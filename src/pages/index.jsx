@@ -1,10 +1,10 @@
-import React from 'react';
+import React from "react";
 
 /**
- * Main index page of the website
+ * Home page of the website
  */
-function IndexPage() {
+function HomePage() {
   return <h1>Hello, world</h1>;
 }
-  
-export default IndexPage;
+
+export default HomePage;
