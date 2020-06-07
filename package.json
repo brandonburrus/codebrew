@@ -1,0 +1,20 @@
+{
+  "name": "codebrew",
+  "version": "0.0.0",
+  "description": "Website for the Codebrew Podcast",
+  "main": "index.js",
+  "repository": "https://github.com/BrandonBurrus/codebrew.git",
+  "author": "Alexis Schaetzle, Brandon Burrus, Juan Palomino",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "next",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^9.4.4",
+    "react": "^16.13.1",
+    "react-dom": "^16.13.1"
+  }
+}
