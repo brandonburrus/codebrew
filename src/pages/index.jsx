@@ -1,4 +1,4 @@
-import React from "react";
+import React from 'react';
 
 /**
  * Home page of the website

@@ -1,4 +1,4 @@
-import React from "react";
+import React from 'react';
 
 /**
  * Page to display a list of all the podcast episodes
