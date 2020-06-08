@@ -25,9 +25,13 @@
     }
   },
   "dependencies": {
+    "axios": "^0.19.2",
     "glob": "^7.1.6",
     "meta-marked": "^0.4.2",
+    "mp3-duration-estimate": "^1.0.1",
     "next": "^9.4.4",
+    "node-fetch": "^2.6.0",
+    "numeral": "^2.0.6",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
     "rss": "^1.2.2",

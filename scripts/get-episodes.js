@@ -11,6 +11,9 @@ const RSS = require('rss');
 const md = require('meta-marked');
 const globCb = require('glob');
 const slugify = require('url-slug');
+const estimator = require('mp3-duration-estimate');
+const fetch = require('node-fetch');
+const numeral = require('numeral');
 
 const glob = util.promisify(globCb);
 const readFile = util.promisify(fs.readFile);
@@ -20,7 +23,9 @@ const inputEpisodesGlobPath = path.join(__dirname, '../episodes/*.md');
 const outputRssXmlFilePath = path.join(__dirname, '../public/rss.xml');
 const outputEpisodesJsonFilePath = path.join(__dirname, '../src/lib/episodes.json');
 
-const feed = new RSS(require('./feedMetadata.json'));
+const feedMetadata = require('./feedMetadata.json');
+const feed = new RSS(feedMetadata);
+const durationEstimator = estimator.default(new estimator.FetchDataReader(fetch));
 
 /**
  * Takes feed object and writes the xml data to rss file
@@ -47,11 +52,13 @@ async function getEpisodeJson(filePath) {
  * Takes episode data object from meta-marked and
  * outputs a flattened format with additional info
  */
-function convertEpisodeToExpectedFormat(episode) {
+async function convertEpisodeToExpectedFormat(episode) {
+  const estimatedDuration = await durationEstimator(episode.meta.audioUrl);
   return {
     slugUrl: slugify(episode.meta.title),
     ...episode.meta,
     guid: slugify(`${episode.meta.title} ${episode.meta.episode}`),
+    duration: estimatedDuration,
     markup: {
       __html: episode.html,
     },
@@ -78,9 +85,28 @@ function addEpisodeToFeed(episode) {
   feed.item({
     title: episode.title,
     description: episode.description,
-    url: episode.audioUrl,
+    url: episode.slugUrl,
     guid: episode.guid,
     date: episode.date,
+    enclosure: {
+      url: episode.audioUrl,
+      type: 'audio/mpeg',
+    },
+    custom_elements: [
+      { 'itunes:episode': episode.episode },
+      { 'itunes:title': episode.title },
+      { 'itunes:subtitle': episode.description },
+      { 'itunes:duration': numeral(episode.duration).format('00:00:00') },
+      { 'itunes:explicit': 'yes' },
+      { 'itunes:episodeType': 'full' },
+      {
+        'itunes:image': {
+          _attr: {
+            href: feedMetadata.image_url,
+          },
+        },
+      },
+    ],
   });
 }
 
@@ -93,7 +119,7 @@ async function writeEpisodesToJson(filePath, episodeJson) {
 }
 
 getEpisodeJson(inputEpisodesGlobPath)
-  .then(episodes => episodes.map(convertEpisodeToExpectedFormat))
+  .then(episodes => Promise.all(episodes.map(convertEpisodeToExpectedFormat)))
   .then(episodes => {
     writeEpisodesToJson(outputEpisodesJsonFilePath, mapEpisodeArrayToSlugUrlHash(episodes));
     episodes.forEach(addEpisodeToFeed);

@@ -6,6 +6,7 @@
     "audioUrl": "https://codebrew-episodes.s3-us-west-1.amazonaws.com/test.mp3",
     "date": 1591588740967,
     "guid": "this-is-a-test-0",
+    "duration": 27,
     "markup": {
       "__html": "<h1 id=\"header\">Header</h1>\n<p>This is a test episode!</p>\n"
     }
