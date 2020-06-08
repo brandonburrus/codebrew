@@ -1,6 +1,6 @@
 module.exports = {
   parserOptions: {
-    ecmaVersion: 6,
+    ecmaVersion: 2020,
     ecmaFeatures: {
       jsx: true,
     },
@@ -11,6 +11,7 @@ module.exports = {
     es6: true,
     browser: true,
     jest: true,
+    commonjs: true,
   },
   plugins: [
     'compat',

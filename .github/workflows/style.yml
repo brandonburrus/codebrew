@@ -11,6 +11,8 @@ jobs:
     steps:
       - name: Checkout Source Code
         uses: actions/checkout@v2
+      - name: Install Packages
+        run: yarn install --frozen-lockfile
       - name: Run ESLint
         run: yarn lint
       - name: Run Prettier
