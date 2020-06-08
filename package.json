@@ -11,9 +11,11 @@
     "dev": "next",
     "build": "next build",
     "export": "next export",
+    "package": "yarn build && yarn export",
     "start": "next start",
     "lint": "eslint ./src --ext .js,.jsx",
-    "style": "prettier ./src --check"
+    "style": "prettier ./src --check",
+    "generate": "node scripts/get-episodes.js"
   },
   "husky": {
     "hooks": {
@@ -23,9 +25,13 @@
     }
   },
   "dependencies": {
+    "glob": "^7.1.6",
+    "meta-marked": "^0.4.2",
     "next": "^9.4.4",
     "react": "^16.13.1",
-    "react-dom": "^16.13.1"
+    "react-dom": "^16.13.1",
+    "rss": "^1.2.2",
+    "url-slug": "^2.3.1"
   },
   "devDependencies": {
     "@commitlint/cli": "^8.3.5",
