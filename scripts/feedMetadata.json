@@ -22,6 +22,7 @@
       "itunes:keywords": "html,html5,css,css3,js,javascript,webdevelopment,softwareengineering,codingbootcamp"
     },
     { "itunes:summary": "TODO: iTunes Summary" },
+    { "itunes:explicit": "yes" },
     {
       "itunes:owner": [{ "itunes:name": "Brandon Burrus" }, { "itunes:email": "brandon@burrus.io" }]
     },
