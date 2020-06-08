@@ -4,6 +4,7 @@ module.exports = {
     ecmaFeatures: {
       jsx: true,
     },
+    sourceType: 'module',
   },
   extends: ['plugin:prettier/recommended'],
   env: {
@@ -13,7 +14,6 @@ module.exports = {
   },
   plugins: [
     'compat',
-    'import',
     'jest',
     'jsx-a11y',
     'prettier',
@@ -290,48 +290,6 @@ module.exports = {
     'symbol-description': 'warn', // Require that symbols have descriptions
     'template-curly-spacing': 'off', // Prettier
     'yield-star-spacing': 'off', // Prettier
-
-    /* Import rules */
-    // https://github.com/benmosher/eslint-plugin-import#rules
-    'import/no-unresolved': 'warn', // Import module must be resolvable
-    'import/named': 'off', // Named imports must be defined in resolved imports
-    'import/default': 'off', // Default imports must be defined in resolved imports
-    'import/namespace': 'error', // Wildcard import identifiers are valid when dereferenced
-    'import/no-restricted-paths': 'off', // Constrain imports to specific file trees
-    'import/no-absolute-path': 'warn', // Force relative path resolving instead of absolute paths
-    'import/no-dynamic-require': 'off', // require() cannot be used with an expression
-    'import/no-internal-modules': 'off', // Blacklist of importing sub-modules of other modules
-    'import/no-webpack-loader-syntax': 'warn', // No webpack importing syntax
-    'import/no-self-import': 'error', // Modules cannot import themselves
-    'import/no-cycle': 'error', // No cyclical importing
-    'import/no-useless-path-segments': 'warn', // Avoid longer path segments when shorter ones are available
-    'import/no-relative-parent-imports': 'off', // No importing from parent directories
-    'import/export': 'warn', // No invalid/repeated exports
-    'import/no-named-as-default': 'off', // No named exports that are the default export
-    'import/no-named-as-default-member': 'off', // No using named exports when imported
-    'import/no-deprecated': 'warn', // No importing anything marked as @deprecated
-    'import/no-extraneous-dependencies': 'error', // No importing of something not in package.json
-    'import/no-mutable-exports': 'warn', // No exporting of anything thats not a constant
-    'import/unambiguous': 'off', // Warn if a module could be parsed as a script (no applicable to module environment)
-    'import/no-commonjs': 'off', // No using CommonJS import/export syntax (aka no module.exports/require())
-    'import/no-amd': 'warn', // No using AMD import/export syntax
-    'import/no-nodejs-modules': 'off', // No using Node.js core modules (like path, fs, or http)
-    'import/first': 'warn', // All imports have to be at the top of a file
-    'import/exports-last': 'off', // Exports have to be at the bottom of the file
-    'import/no-duplicates': 'warn', // Ensure all imports from same modules are grouped together
-    'import/no-namespace': 'warn', // No wildcard imports
-    'import/extensions': 'off', // Force consistency of import extensions
-    'import/order': 'off', // Imports have to be in a specific order
-    'import/newline-after-import': 'off', // Prettier
-    'import/prefer-default-export': 'off', // Always try to use default exports before named exports
-    'import/max-dependencies': 'off', // Enforce limit of number of imports
-    'import/no-unassigned-import': 'off', // No floating import statements that don't do anything
-    'import/no-named-default': 'off', // Default export cannot also have an identifier
-    'import/no-anonymous-default-export': 'off', // No unnamed default export
-    'import/no-named-export': 'off', // No named exports (default only)
-    'import/no-anonymous-default-export': 'off', // Default export must have an identifier
-    'import/group-exports': 'off', // Exports must be grouped together into a single declaration
-    'import/dynamic-import-chunkname': 'off', // No dynamic import() syntax
 
     /* Jest rules */
     // https://github.com/jest-community/eslint-plugin-jest#rules
