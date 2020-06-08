@@ -2,42 +2,53 @@
     <channel>
         <title><![CDATA[Codebrew]]></title>
         <description><![CDATA[TODO: Description]]></description>
-        <link>http://codebrew.fm</link>
+        <link>https://codebrew.fm</link>
         <image>
-            <url>http://codebrew.fm/icon.png</url>
+            <url>https://codebrew.fm/icon.png</url>
             <title>Codebrew</title>
-            <link>http://codebrew.fm</link>
+            <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 08 Jun 2020 04:44:19 GMT</lastBuildDate>
-        <atom:link href="http://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
+        <lastBuildDate>Mon, 08 Jun 2020 06:14:33 GMT</lastBuildDate>
+        <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2020 Brandon Burrus]]></copyright>
         <language><![CDATA[en]]></language>
         <managingEditor><![CDATA[Brandon Burrus]]></managingEditor>
         <webMaster><![CDATA[Brandon Burrus]]></webMaster>
-        <docs>http://codebrew.fm</docs>
+        <docs>https://codebrew.fm</docs>
         <ttl>60</ttl>
         <category><![CDATA[Technology]]></category>
         <category><![CDATA[Web Development]]></category>
         <category><![CDATA[Software Engineering]]></category>
         <itunes:subtitle>TODO: Subtitle</itunes:subtitle>
         <itunes:author>Alexis Schaetzle, Brandon Burrus, and Juan Palomino - Software Engineers</itunes:author>
+        <itunes:keywords>html,html5,css,css3,js,javascript,webdevelopment,softwareengineering,codingbootcamp</itunes:keywords>
         <itunes:summary>TODO: iTunes Summary</itunes:summary>
         <itunes:owner>
             <itunes:name>Brandon Burrus</itunes:name>
             <itunes:email>brandon@burrus.io</itunes:email>
         </itunes:owner>
-        <itunes:image href="http://example.com/podcasts/everything/AllAboutEverything.jpg"/>
+        <itunes:image href="https://codebrew.fm/icon.png"/>
         <itunes:category text="Technology">
-            <itunes:category text="Gadgets"/>
         </itunes:category>
+        <itunes:category text="Business">
+            <itunes:category text="Careers"/>
+        </itunes:category>
+        <itunes:type>episodic</itunes:type>
         <item>
             <title><![CDATA[This is a test]]></title>
             <description><![CDATA[Test]]></description>
-            <link>https://codebrew-episodes.s3-us-west-1.amazonaws.com/test.mp3</link>
+            <link>this-is-a-test</link>
             <guid isPermaLink="false">this-is-a-test-0</guid>
             <pubDate>Mon, 08 Jun 2020 03:59:00 GMT</pubDate>
+            <enclosure url="https://codebrew-episodes.s3-us-west-1.amazonaws.com/test.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>0</itunes:episode>
+            <itunes:title>This is a test</itunes:title>
+            <itunes:subtitle>Test</itunes:subtitle>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/icon.png"/>
         </item>
     </channel>
 </rss>

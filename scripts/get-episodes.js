@@ -20,7 +20,8 @@ const inputEpisodesGlobPath = path.join(__dirname, '../episodes/*.md');
 const outputRssXmlFilePath = path.join(__dirname, '../public/rss.xml');
 const outputEpisodesJsonFilePath = path.join(__dirname, '../src/lib/episodes.json');
 
-const feed = new RSS(require('./feedMetadata.json'));
+const feedMetadata = require('./feedMetadata.json');
+const feed = new RSS(feedMetadata);
 
 /**
  * Takes feed object and writes the xml data to rss file
@@ -78,9 +79,27 @@ function addEpisodeToFeed(episode) {
   feed.item({
     title: episode.title,
     description: episode.description,
-    url: episode.audioUrl,
+    url: episode.slugUrl,
     guid: episode.guid,
     date: episode.date,
+    enclosure: {
+      url: episode.audioUrl,
+      type: 'audio/mpeg',
+    },
+    custom_elements: [
+      { 'itunes:episode': episode.episode },
+      { 'itunes:title': episode.title },
+      { 'itunes:subtitle': episode.description },
+      { 'itunes:explicit': 'yes' },
+      { 'itunes:episodeType': 'full' },
+      {
+        'itunes:image': {
+          _attr: {
+            href: feedMetadata.image_url,
+          },
+        },
+      },
+    ],
   });
 }
 

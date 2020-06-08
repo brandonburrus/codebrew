@@ -1,10 +1,10 @@
 {
   "title": "Codebrew",
   "description": "TODO: Description",
-  "feed_url": "http://codebrew.fm/rss.xml",
-  "site_url": "http://codebrew.fm",
-  "image_url": "http://codebrew.fm/icon.png",
-  "docs": "http://codebrew.fm",
+  "feed_url": "https://codebrew.fm/rss.xml",
+  "site_url": "https://codebrew.fm",
+  "image_url": "https://codebrew.fm/icon.png",
+  "docs": "https://codebrew.fm",
   "managingEditor": "Brandon Burrus",
   "webMaster": "Brandon Burrus",
   "copyright": "2020 Brandon Burrus",
@@ -19,15 +19,16 @@
     { "itunes:subtitle": "TODO: Subtitle" },
     { "itunes:author": "Alexis Schaetzle, Brandon Burrus, and Juan Palomino - Software Engineers" },
     {
-      "itunes:summary": "TODO: iTunes Summary"
+      "itunes:keywords": "html,html5,css,css3,js,javascript,webdevelopment,softwareengineering,codingbootcamp"
     },
+    { "itunes:summary": "TODO: iTunes Summary" },
     {
       "itunes:owner": [{ "itunes:name": "Brandon Burrus" }, { "itunes:email": "brandon@burrus.io" }]
     },
     {
       "itunes:image": {
         "_attr": {
-          "href": "http://example.com/podcasts/everything/AllAboutEverything.jpg"
+          "href": "https://codebrew.fm/icon.png"
         }
       }
     },
@@ -37,15 +38,27 @@
           "_attr": {
             "text": "Technology"
           }
+        }
+      ]
+    },
+    {
+      "itunes:category": [
+        {
+          "_attr": {
+            "text": "Business"
+          }
         },
         {
           "itunes:category": {
             "_attr": {
-              "text": "Gadgets"
+              "text": "Careers"
             }
           }
         }
       ]
+    },
+    {
+      "itunes:type": "episodic"
     }
   ]
 }
