@@ -12,9 +12,9 @@ function SingleEpisodePage() {
     <div>
       {/* eslint-disable-next-line react/no-danger */}
       <div dangerouslySetInnerHTML={episode.markup} />
-      <audio controls>
-        <source src={episode.audioUrl} type='audio/mpeg' />
-      </audio>
+      {/* <audio controls> */}
+      {/*   <source src={episode.audioUrl} type='audio/mpeg' /> */}
+      {/* </audio> */}
     </div>
   ) : (
     <p>Episode doesn't exist!</p>
