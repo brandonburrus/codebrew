@@ -1,6 +1,7 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { ThemeProvider, CSSReset } from '@chakra-ui/core';
 import { THEME } from '../appConfig';
+import { VolumeContext } from '../lib/service/VolumeService';
 
 import '../common/styles/app.css';
 
@@ -9,11 +10,14 @@ import '../common/styles/app.css';
  */
 function App(props) {
   const { Component: Page, pageProps } = props;
+  const volumeState = useState(1.0);
 
   return (
     <ThemeProvider theme={THEME}>
       <CSSReset />
-      <Page {...pageProps} />
+      <VolumeContext.Provider value={volumeState}>
+        <Page {...pageProps} />
+      </VolumeContext.Provider>
     </ThemeProvider>
   );
 }

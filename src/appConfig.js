@@ -15,7 +15,7 @@ export const THEME = {
   ...theme,
   colors: {
     ...theme.colors,
-    primaryFg: '#709FEB',
-    primaryBg: '#1C1826',
+    primary: '#709FEB',
+    secondary: '#1C1826',
   },
 };

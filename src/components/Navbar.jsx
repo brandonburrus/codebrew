@@ -13,12 +13,11 @@ function Navbar() {
   const { asPath: currentHref } = useRouter();
 
   return (
-    <Box bg='primaryBg' w='100%' maxW='100vw' minW={CONTAINER_BREAKPOINTS[0]}>
+    <Box bg='gray.900' w='100%' maxW='100vw' minW={CONTAINER_BREAKPOINTS[0]}>
       <Flex
         as='header'
         flexDir='row'
         alignItems='center'
-        bg='primaryBg'
         maxW={CONTAINER_BREAKPOINTS}
         m='auto'
         pl='2.2rem'
@@ -29,8 +28,8 @@ function Navbar() {
           href={ROUTES.home}
           style={{ display: 'flex', flexDirection: 'row', padding: '1.2rem 0' }}
         >
-          <Box as={CoffeeIcon} color='primaryFg' w='2.4rem' h='2.4rem' mr='0.75rem' />
-          <Heading color='primaryFg' fontSize='2rem' flexGrow={1}>
+          <Box as={CoffeeIcon} color='primary' w='2.4rem' h='2.4rem' mr='0.75rem' />
+          <Heading as='h1' color='primary' fontSize='2rem' flexGrow={1}>
             The Codebrew Podcast
           </Heading>
         </a>
@@ -49,11 +48,11 @@ function Navbar() {
               py='1.12rem'
               display='block'
               borderBottom={
-                routeHref === currentHref ? '5px solid ' + THEME.colors.primaryFg : undefined
+                routeHref === currentHref ? '5px solid ' + THEME.colors.primary : undefined
               }
               borderTop='5px solid #fff0'
               textDecoration='none'
-              _hover={{ color: 'primaryFg' }}
+              _hover={{ color: 'primary' }}
               _focus={{ outline: 0 }}
             >
               {capitalize(routeName)}
