@@ -1,15 +1,16 @@
 import React from 'react';
-import Navbar from '../components/Navbar';
+import Layout from '../components/Layout';
+import LandingHero from '../components/LandingHero';
 
 /**
  * Home page of the website
  */
 function HomePage() {
   return (
-    <main>
-      <h1>Hello, world!</h1>
-      <Navbar />
-    </main>
+    <Layout>
+      {/* Home page landing hero */}
+      <LandingHero />
+    </Layout>
   );
 }
 
