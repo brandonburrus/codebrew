@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@300;600&family=Raleway:wght@400;700&display=swap');
+
+html,
+body,
+#__next {
+  display: flex;
+  min-height: 100vh;
+  min-width: 100vw;
+  background-color: #fafafa;
+}
+
+header,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+}
+
+a,
+p,
+li {
+  font-family: 'Mukta', sans-serif;
+}

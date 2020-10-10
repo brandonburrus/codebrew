@@ -1,15 +1,14 @@
 import React from 'react';
-import Navbar from '../components/Navbar';
+import Layout from '../components/Layout';
 
 /**
  * Page to display a list of all the podcast episodes
  */
 function AllEpisodesPage() {
   return (
-    <main>
+    <Layout>
       <h1>Episodes</h1>
-      <Navbar />
-    </main>
+    </Layout>
   );
 }
 
