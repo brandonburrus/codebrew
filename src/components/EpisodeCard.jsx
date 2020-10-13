@@ -38,7 +38,9 @@ function EpisodeCard(props) {
         audio.current.play();
       }
       setIsPlaying(!isPlaying);
-    } catch (e) {}
+    } catch (err) {
+      console.error(err);
+    }
   }
 
   function seek(toPosition) {
@@ -86,7 +88,7 @@ function EpisodeCard(props) {
         listenInterval={50}
         onListen={setPlayPosition}
         onEnded={() => setIsPlaying(false)}
-        ref={ref => (audio.current = ref.audioEl.current)}
+        ref={ref => (audio.current = ref?.audioEl.current)}
       />
       <Flex direction='row' alignItems='center' mt='1.4rem'>
         <Button
