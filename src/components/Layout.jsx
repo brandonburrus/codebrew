@@ -1,5 +1,5 @@
 import React from 'react';
-import { Box, Flex } from '@chakra-ui/core';
+import { Flex } from '@chakra-ui/core';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import PropTypes from 'prop-types';
@@ -12,10 +12,10 @@ function Layout(props) {
 
   return (
     <Flex direction='column' w='100vw'>
-      <Box flexGrow={1}>
+      <Flex direction='column' flexGrow={1}>
         <Navbar />
         {children}
-      </Box>
+      </Flex>
       <Footer />
     </Flex>
   );
