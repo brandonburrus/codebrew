@@ -1,0 +1,80 @@
+.episodeMarkup {
+  color: white;
+  max-width: 48em;
+}
+
+.episodeMarkup h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.episodeMarkup h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-top: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.episodeMarkup h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-top: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.episodeMarkup h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-top: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.episodeMarkup p {
+  margin-bottom: 0.6rem;
+}
+
+.episodeMarkup ul > li {
+  margin-left: 1.4rem;
+}
+
+.episodeMarkup ol > li {
+  margin-left: 1rem;
+}
+
+.episodeMarkup hr {
+  margin-top: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.episodeMarkup a {
+  color: #709feb;
+}
+
+.episodeMarkup a:hover {
+  text-decoration: underline;
+}
+
+.episodeMarkup img {
+  border-radius: 1.2rem;
+}
+
+.episodeMarkup code {
+  background-color: #242838;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.episodeMarkup pre {
+  background-color: #242838;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.6rem;
+  border-radius: 0.6rem;
+}
+
+.episodeMarkup blockquote {
+  border-left: 3px solid #709feb;
+  padding-left: 0.6rem;
+  border-radius: 2px;
+}
