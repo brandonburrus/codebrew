@@ -1,7 +1,7 @@
 import React from 'react';
 import EpisodeCard from '../EpisodeCard';
 import usePaginatedEpisodes from '../../lib/usePaginatedEpisodes';
-import { Box, Heading, Button } from '@chakra-ui/core';
+import { Box, Heading, Button, Flex } from '@chakra-ui/core';
 import { CONTAINER_BREAKPOINTS, ROUTES } from '../../appConfig';
 import { useRouter } from 'next/router';
 
@@ -21,19 +21,21 @@ function LatestEpisodes() {
         {latestEpisodes.map(episode => (
           <EpisodeCard episode={episode} key={episode.id} mb='2rem' />
         ))}
-        <Button
-          onClick={() => push(ROUTES.episodes)}
-          variant='outline'
-          borderColor='primary'
-          color='white'
-          fontSize='1rem'
-          mt='0.5rem'
-          mx='auto'
-          p='1.4rem'
-          _hover={{ bg: 'primary' }}
-        >
-          View More Episodes
-        </Button>
+        <Flex>
+          <Button
+            onClick={() => push(ROUTES.episodes)}
+            variant='outline'
+            borderColor='primary'
+            color='white'
+            fontSize='1rem'
+            mt='0.5rem'
+            mx='auto'
+            p='1.4rem'
+            _hover={{ bg: 'primary' }}
+          >
+            View More Episodes
+          </Button>
+        </Flex>
       </Box>
     </Box>
   );
