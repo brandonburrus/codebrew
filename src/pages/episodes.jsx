@@ -13,8 +13,6 @@ function AllEpisodesPage() {
   const [page, setPage] = useState(0);
   const [latestEpisodes, numOfPages] = usePaginatedEpisodes(page, 5, 'desc');
 
-  console.log(page);
-
   return (
     <Layout>
       <Box bg='gray.700' flexGrow={1} pt='2rem'>
