@@ -29,7 +29,7 @@
     "glob": "^7.1.6",
     "meta-marked": "^0.4.2",
     "mp3-duration-estimate": "^1.0.1",
-    "next": "^9.4.4",
+    "next": "^11.1.0",
     "node-fetch": "^2.6.1",
     "numeral": "^2.0.6",
     "react": "^16.13.1",
