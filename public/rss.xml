@@ -9,10 +9,10 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 08 Jun 2020 06:53:37 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 05 Sep 2021 19:04:47 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
-        <copyright><![CDATA[2020 Brandon Burrus]]></copyright>
+        <copyright><![CDATA[2021 Brandon Burrus]]></copyright>
         <language><![CDATA[en]]></language>
         <managingEditor><![CDATA[Brandon Burrus]]></managingEditor>
         <webMaster><![CDATA[Brandon Burrus]]></webMaster>
@@ -22,7 +22,7 @@
         <category><![CDATA[Web Development]]></category>
         <category><![CDATA[Software Engineering]]></category>
         <itunes:subtitle>TODO: Subtitle</itunes:subtitle>
-        <itunes:author>Alexis Schaetzle, Brandon Burrus, and Juan Palomino - Software Engineers</itunes:author>
+        <itunes:author>Andrew Moses, Brandon Burrus, Dane Burns, Jake Kile, Joseph Jepson</itunes:author>
         <itunes:keywords>html,html5,css,css3,js,javascript,webdevelopment,softwareengineering,codingbootcamp</itunes:keywords>
         <itunes:summary>TODO: iTunes Summary</itunes:summary>
         <itunes:explicit>yes</itunes:explicit>
@@ -43,7 +43,7 @@
             <link>this-is-a-test</link>
             <guid isPermaLink="false">this-is-a-test-0</guid>
             <pubDate>Mon, 08 Jun 2020 03:59:00 GMT</pubDate>
-            <enclosure url="https://codebrew-episodes.s3-us-west-1.amazonaws.com/test.mp3" length="0" type="audio/mpeg"/>
+            <enclosure url="https://episodes.codebrew.fm/test.mp3" length="0" type="audio/mpeg"/>
             <itunes:episode>0</itunes:episode>
             <itunes:title>This is a test</itunes:title>
             <itunes:subtitle>Test</itunes:subtitle>
