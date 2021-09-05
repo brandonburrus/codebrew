@@ -4,7 +4,7 @@
   "description": "Website for the Codebrew Podcast",
   "main": "index.js",
   "repository": "https://github.com/BrandonBurrus/codebrew.git",
-  "author": "Alexis Schaetzle, Brandon Burrus, Juan Palomino",
+  "author": "Andrew Moses, Brandon Burrus, Dane Burns, Jake Kile, Joseph Jepson",
   "license": "MIT",
   "private": true,
   "scripts": {

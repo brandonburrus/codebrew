@@ -7,7 +7,7 @@
   "docs": "https://codebrew.fm",
   "managingEditor": "Brandon Burrus",
   "webMaster": "Brandon Burrus",
-  "copyright": "2020 Brandon Burrus",
+  "copyright": "2021 Brandon Burrus",
   "language": "en",
   "categories": ["Technology", "Web Development", "Software Engineering"],
   "pubDate": "June 20, 2020 12:00:00 GMT",
@@ -17,7 +17,7 @@
   },
   "custom_elements": [
     { "itunes:subtitle": "TODO: Subtitle" },
-    { "itunes:author": "Alexis Schaetzle, Brandon Burrus, and Juan Palomino - Software Engineers" },
+    { "itunes:author": "Andrew Moses, Brandon Burrus, Dane Burns, Jake Kile, Joseph Jepson" },
     {
       "itunes:keywords": "html,html5,css,css3,js,javascript,webdevelopment,softwareengineering,codingbootcamp"
     },
