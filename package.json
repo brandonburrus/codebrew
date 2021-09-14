@@ -29,10 +29,10 @@
     "glob": "^7.1.6",
     "meta-marked": "^0.4.2",
     "mp3-duration-estimate": "^1.0.1",
-    "next": "^9.4.4",
+    "next": "^11.1.2",
     "node-fetch": "^2.6.1",
     "numeral": "^2.0.6",
-    "react": "^16.13.1",
+    "react": "^17.0.2",
     "react-dom": "^16.13.1",
     "rss": "^1.2.2",
     "url-slug": "^2.3.1"
@@ -40,6 +40,7 @@
   "devDependencies": {
     "@commitlint/cli": "^8.3.5",
     "@commitlint/config-conventional": "^8.3.4",
+    "autoprefixer": "^10.3.4",
     "eslint": "^7.2.0",
     "eslint-config-prettier": "^6.11.0",
     "eslint-plugin-compat": "^3.7.0",
@@ -52,6 +53,8 @@
     "eslint-plugin-react-hooks": "^4.0.4",
     "eslint-plugin-react-perf": "^3.2.3",
     "husky": "^4.2.5",
-    "prettier": "^2.0.5"
+    "postcss": "^8.3.6",
+    "prettier": "^2.0.5",
+    "tailwindcss": "^2.2.15"
   }
 }
