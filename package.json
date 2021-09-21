@@ -1,6 +1,6 @@
 {
   "name": "codebrew",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Website for the Codebrew Podcast",
   "main": "index.js",
   "repository": "https://github.com/BrandonBurrus/codebrew.git",
