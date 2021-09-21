@@ -435,7 +435,7 @@ module.exports = {
     'react/prefer-read-only-props': 'warn', // Ensure that props are always read-only
     'react/prefer-stateless-function': 'warn', // Components that don't have state should always be functional components
     'react/prop-types': 'off', // Components always have to have propTypes
-    'react/react-in-jsx-scope': 'warn', // Ensure React is imported when using JSX
+    'react/react-in-jsx-scope': 'off', // Ensure React is imported when using JSX
     'react/require-default-props': 'off', // Require default props definition for any non-required prop
     'react/require-optimization': 'off', // Force all components to implement shouldComponentUpdate() or be a PureComponent
     'react/require-render-return': 'error', // All render() methods must return a value
