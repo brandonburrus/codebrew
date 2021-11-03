@@ -1,4 +1,6 @@
 import React from 'react';
+import withLayout from '../layout/withLayout';
+
 import 'tailwindcss/tailwind.css';
 
 /**
@@ -15,4 +17,4 @@ function HomePage() {
   );
 }
 
-export default HomePage;
+export default withLayout(HomePage);
