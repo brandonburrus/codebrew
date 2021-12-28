@@ -25,7 +25,10 @@
     }
   },
   "dependencies": {
+    "@headlessui/react": "^1.4.2",
+    "@heroicons/react": "^1.0.5",
     "axios": "^0.24.0",
+    "clsx": "^1.1.1",
     "glob": "^7.1.6",
     "meta-marked": "^0.5.0",
     "mp3-duration-estimate": "^1.0.1",
@@ -39,10 +42,13 @@
     "url-slug": "^3.0.2"
   },
   "devDependencies": {
+    "@babel/core": "^7.16.5",
     "@commitlint/cli": "^14.1.0",
     "@commitlint/config-conventional": "^14.1.0",
+    "@tailwindcss/forms": "^0.4.0",
+    "@tailwindcss/typography": "^0.5.0",
     "autoprefixer": "^10.3.4",
-    "eslint": "^8.1.0",
+    "eslint": "7.x",
     "eslint-config-prettier": "^8.3.0",
     "eslint-plugin-compat": "^3.7.0",
     "eslint-plugin-import": "^2.21.0",
@@ -56,6 +62,6 @@
     "husky": "^4.2.5",
     "postcss": "^8.3.6",
     "prettier": "^2.0.5",
-    "tailwindcss": "^2.2.15"
+    "tailwindcss": "2.x"
   }
 }

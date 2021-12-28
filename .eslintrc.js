@@ -200,7 +200,7 @@ module.exports = {
     'lines-between-class-members': 'off', // Prettier
     'max-depth': 'off', // Maximum depth that blocks can be nested
     'max-len': 'off', // Prettier
-    'max-lines': ['warn', 250], // Maximum number of lines per file
+    'max-lines': ['warn', 450], // Maximum number of lines per file
     'max-lines-per-function': 'off', // Maximum number of lines per function
     'max-nested-callbacks': 'off', // Maximum depth that callbacks can be nested
     'max-params': ['warn', 6], // Maximum number of params a function can have
