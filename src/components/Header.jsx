@@ -8,7 +8,7 @@ const navigation = [
   { name: 'About Us', href: '/about' },
 ];
 
-function Header() {
+export default function Header() {
   return (
     <header>
       <Popover className='relative bg-white'>
@@ -82,5 +82,3 @@ function Header() {
     </header>
   );
 }
-
-export default Header;
