@@ -1,4 +1,4 @@
-import React, { Fragment } from 'react';
+import React from 'react';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
 import PodcastPlatforms from '../components/PodcastPlatforms';
@@ -46,30 +46,28 @@ function HomePage() {
     <div className='bg-white'>
       <Header />
       <main>
-        <div>
-          <Hero />
-          <PodcastPlatforms />
-          {/* Latest Episodes */}
-          <div className='bg-gray-900'>
-            <div className='max-w-6xl mx-auto pt-12 pb-10'>
-              <h2 className='text-3xl text-indigo-500 font-bold'>Latest Episodes</h2>
-              <div className='pt-10 grid gap-16 lg:grid-cols-2 lg:gap-x-5 lg:gap-y-12'>
-                {posts.map(post => (
-                  <div key={post.title}>
-                    <p className='text-sm text-gray-300'>
-                      <time dateTime={post.datetime}>{post.date}</time>
-                    </p>
-                    <a href='/' className='mt-2 block'>
-                      <p className='text-xl font-semibold text-gray-100'>{post.title}</p>
-                      <p className='mt-3 text-base text-gray-300'>{post.description}</p>
-                    </a>
-                  </div>
-                ))}
-              </div>
-              <a href='/' className='mt-8 text-indigo-500 font-bold text-center w-full block'>
-                See All Episodes
-              </a>
+        <Hero />
+        <PodcastPlatforms />
+        {/* Latest Episodes */}
+        <div className='bg-gray-900'>
+          <div className='max-w-6xl mx-auto pt-12 pb-10'>
+            <h2 className='text-3xl text-indigo-500 font-bold'>Latest Episodes</h2>
+            <div className='pt-10 grid gap-16 lg:grid-cols-2 lg:gap-x-5 lg:gap-y-12'>
+              {posts.map(post => (
+                <div key={post.title}>
+                  <p className='text-sm text-gray-300'>
+                    <time dateTime={post.datetime}>{post.date}</time>
+                  </p>
+                  <a href='/' className='mt-2 block'>
+                    <p className='text-xl font-semibold text-gray-100'>{post.title}</p>
+                    <p className='mt-3 text-base text-gray-300'>{post.description}</p>
+                  </a>
+                </div>
+              ))}
             </div>
+            <a href='/' className='mt-8 text-indigo-500 font-bold text-center w-full block'>
+              See All Episodes
+            </a>
           </div>
         </div>
       </main>
