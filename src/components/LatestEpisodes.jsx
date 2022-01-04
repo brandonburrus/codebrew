@@ -37,7 +37,7 @@ const posts = [
 
 export default function LatestEpisodes() {
   return (
-    <div className='bg-gray-900'>
+    <div className='bg-gray-900 px-4 sm:px-6 lg:px-8'>
       <div className='max-w-6xl mx-auto pt-12 pb-10'>
         <h2 className='text-3xl text-indigo-500 font-bold'>Latest Episodes</h2>
         <div className='pt-10 grid gap-16 lg:grid-cols-2 lg:gap-x-5 lg:gap-y-12'>
