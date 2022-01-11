@@ -10,30 +10,30 @@ export default function PodcastPlatforms() {
   return (
     <div className='bg-gray-100'>
       <div className='max-w-7xl mx-auto py-4 pb-12 px-4 sm:px-6 lg:px-8'>
-        <div className='mt-6 grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5'>
-          <div className='col-span-1 flex justify-center md:col-span-2 lg:col-span-1'>
+        <div className='mt-6 grid grid-cols-5 gap-8'>
+          <div className='col-span-1 flex justify-center'>
             <a href='/'>
-              <ApplePodcastsIcon className='h-12 w-auto text-gray-500 hover:text-purple-400' />
+              <ApplePodcastsIcon className='h-8 md:h-10 lg:h-12 w-auto text-gray-500 hover:text-purple-400' />
             </a>
           </div>
-          <div className='col-span-1 flex justify-center md:col-span-2 lg:col-span-1'>
+          <div className='col-span-1 flex justify-center'>
             <a href='/'>
-              <SpotifyIcon className='h-12 w-auto text-gray-500 hover:text-green-400' />
+              <SpotifyIcon className='h-8 md:h-10 lg:h-12 w-auto text-gray-500 hover:text-green-400' />
             </a>
           </div>
-          <div className='col-span-1 flex justify-center md:col-span-2 lg:col-span-1'>
+          <div className='col-span-1 flex justify-center'>
             <a href='/'>
-              <GooglePodcastsIcon className='h-12 w-auto text-gray-500 hover:text-blue-500' />
+              <GooglePodcastsIcon className='h-8 md:h-10 lg:h-12 w-auto text-gray-500 hover:text-blue-500' />
             </a>
           </div>
-          <div className='col-span-1 flex justify-center md:col-span-2 md:col-start-2 lg:col-span-1'>
+          <div className='col-span-1 flex justify-center'>
             <a href='/'>
-              <StitcherIcon className='h-12 w-auto text-gray-500 hover:text-yellow-500' />
+              <StitcherIcon className='h-8 md:h-10 lg:h-12 w-auto text-gray-500 hover:text-yellow-500' />
             </a>
           </div>
-          <div className='col-span-2 flex justify-center md:col-span-2 md:col-start-4 lg:col-span-1'>
+          <div className='col-span-1 flex justify-center'>
             <a href='/'>
-              <TuneInIcon className='h-12 w-auto text-gray-500 hover:text-blue-800' />
+              <TuneInIcon className='h-8 md:h-10 lg:h-12 w-auto text-gray-500 hover:text-blue-800' />
             </a>
           </div>
         </div>
