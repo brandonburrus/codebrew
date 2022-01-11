@@ -8,7 +8,6 @@ function Custom404() {
       <Navbar />
       <div className='flex flex-col justify-center items-center px-4 md:px-8 text-center h-full mt-24'>
         <h1 className='text-2xl'>
-          {' '}
           Oops, our bad. Looks like you found a page that doesn't exist (yet).
         </h1>
 
