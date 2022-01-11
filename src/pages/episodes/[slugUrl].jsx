@@ -2,6 +2,7 @@ import React, { useMemo } from 'react';
 import episodes from '../../lib/episodes.json';
 import useEpisode from '../../lib/useEpisode';
 import EpisodeDescription from '../../components/EpisodeDescription';
+import withLayout from '../../layout/withLayout';
 
 /**
  * Page to display a single episodes content
@@ -25,4 +26,4 @@ export async function getStaticPaths() {
   };
 }
 
-export default SingleEpisodePage;
+export default withLayout(SingleEpisodePage);

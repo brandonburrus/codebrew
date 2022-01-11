@@ -8,7 +8,7 @@
     "guid": "this-is-a-test-0",
     "duration": 27,
     "markup": {
-      "__html": "<h1 id=\"header\">Header</h1>\n<p>This is a test episode!</p>\n"
+      "__html": "<h2 id=\"show-notes\">Show Notes</h2>\n<ul>\n<li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quis repellendus sapiente sed numquam, </li>\n<li>possimus dolor officiis sit odio mollitia doloremque officia libero consequuntur incidunt! </li>\n<li>dicta ratione ad maxime excepturi. Lorem ipsum, dolor sit amet consectetur adipisicing elit. </li>\n</ul>\n"
     }
   }
 }
