@@ -53,7 +53,7 @@ export default function LatestEpisodes() {
             </div>
           ))}
         </div>
-        <a href='/' className='mt-8 text-indigo-500 font-bold text-center w-full block'>
+        <a href='/episodes' className='mt-8 text-indigo-500 font-bold text-center w-full block'>
           See All Episodes
         </a>
       </div>
