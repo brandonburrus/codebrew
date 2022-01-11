@@ -46,10 +46,14 @@ const people = [
     name: 'Joseph Jepson',
     role: 'Front-end Engineer',
     imageUrl: '/assets/img/joseph.jpg',
-    bio: 'Ultricies massa malesuada viverra cras lobortis. Tempor orci hac ligula dapibus mauris sit ut eu. Eget turpis urna maecenas cras. Nisl dictum.',
+    bio: "Howdy! I'm currently working as a front-end developer with a background in the non-profit industry.",
+    longBio: [
+      'Full-Stack Developer with experience in solving real-world problems by building scalable solutions and user-friendly applications. I consider myself a lifelong student and am on a journey of constantly seeking growth opportunities.',
+      'I recently earned my certificate from the University of Arizona Coding Bootcamp in Full-Stack Web Development. Experienced in creating responsive web applications utilizing HTML, CSS, JavaScript, React, Express, Node.js, MySQL, and MongoDB. I am working on learning Go currently!',
+      'In my free time I enjoy watching (good and bad) movies, and mostly garbage-tier tv. I like to play video games occasionally, and cozying up to a good book. If I make it outside during the week, I might be hiking and trying to snap some photos!',
+    ],
     linkedin: 'https://www.linkedin.com/in/josephjepson',
     github: 'https://github.com/alligatormonday',
-    twitter: 'https://twitter.com/KillYourServers',
   },
 ];
 
