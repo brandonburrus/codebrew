@@ -12,7 +12,7 @@ const md = require('meta-marked');
 const globCb = require('glob');
 const slugify = require('url-slug');
 const estimator = require('mp3-duration-estimate');
-const fetch = require('node-fetch');
+const fetch = require('isomorphic-fetch');
 const numeral = require('numeral');
 
 const glob = util.promisify(globCb);
@@ -40,7 +40,7 @@ function writeFeedToXml(filePath) {
  * and returns parsed json content
  */
 async function getEpisodeJson(filePath) {
-  const renderer = md.Renderer();
+  const renderer = new md.Renderer();
   const episodeFilePaths = await glob(filePath);
   const rawEpisodeMarkdown = await Promise.all(
     episodeFilePaths.map(filePath => readFile(filePath, 'utf-8'))

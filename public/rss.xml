@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
     <channel>
-        <title><![CDATA[Codebrew]]></title>
+        <title><![CDATA[Code Brew]]></title>
         <description><![CDATA[TODO: Description]]></description>
         <link>https://codebrew.fm</link>
         <image>
             <url>https://codebrew.fm/podcast-artwork.jpg</url>
-            <title>Codebrew</title>
+            <title>Code Brew</title>
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 05 Sep 2021 19:04:47 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 11 Jan 2022 03:38:58 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2021 Brandon Burrus]]></copyright>
