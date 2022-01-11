@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react';
 import episodes from '../../lib/episodes.json';
 import useEpisode from '../../lib/useEpisode';
+import EpisodeDescription from '../../components/EpisodeDescription';
 
 /**
  * Page to display a single episodes content
@@ -8,17 +9,7 @@ import useEpisode from '../../lib/useEpisode';
 function SingleEpisodePage() {
   const episode = useEpisode();
 
-  return episode ? (
-    <div>
-      {/* eslint-disable-next-line react/no-danger */}
-      <div dangerouslySetInnerHTML={episode.markup} />
-      <audio controls>
-        <source src={episode.audioUrl} type='audio/mpeg' />
-      </audio>
-    </div>
-  ) : (
-    <p>Episode doesn't exist!</p>
-  );
+  return episode ? <EpisodeDescription episode={episode} /> : <p>Episode doesn't exist!</p>;
 }
 
 export async function getStaticProps() {
