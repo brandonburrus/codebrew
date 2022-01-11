@@ -1,8 +1,8 @@
 import React from 'react';
 
-export default function EpisodeDescription(props) {
+function EpisodeDescription(props) {
   return (
-    <div className='relative py-16 bg-white overflow-hidden'>
+    <div className='w-full relative py-16 bg-white overflow-hidden'>
       <div className='hidden lg:block lg:absolute lg:inset-y-0 lg:h-full lg:w-full'>
         <div className='relative h-full text-lg max-w-prose mx-auto' aria-hidden='true'>
           <svg
@@ -106,15 +106,18 @@ export default function EpisodeDescription(props) {
           </p>
         </div>
         <div className='mt-6 prose prose-indigo prose-lg text-gray-500 mx-auto'>
+          <div className='mx-auto'>
+            <audio className='w-full' controls>
+              <source src={props.episode.audioUrl} type='audio/mpeg' />
+            </audio>
+          </div>
           <div className='text'>
             {/* eslint-disable-next-line react/no-danger */}
             <div dangerouslySetInnerHTML={props.episode.markup} />
-            <audio controls>
-              <source src={props.episode.audioUrl} type='audio/mpeg' />
-            </audio>
           </div>
         </div>
       </div>
     </div>
   );
 }
+export default EpisodeDescription;
