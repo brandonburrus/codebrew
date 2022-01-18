@@ -107,7 +107,7 @@ function EpisodeDescription(props) {
         </div>
         <div className='mt-6 prose prose-indigo prose-lg text-gray-500 mx-auto'>
           <div className='mx-auto'>
-            <audio className='w-full' controls>
+            <audio className='w-full rounded' controls>
               <source src={props.episode.audioUrl} type='audio/mpeg' />
             </audio>
           </div>
