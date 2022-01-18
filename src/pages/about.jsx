@@ -2,13 +2,20 @@ import { useState, useRef, Fragment } from 'react';
 import withLayout from '../layout/withLayout';
 import { FaLinkedin as LinkedIn, FaTwitter as Twitter, FaGithub as GitHub } from 'react-icons/fa';
 import { Dialog, Transition } from '@headlessui/react';
+import Navbar from '../components/Navbar';
 
 const people = [
   {
     name: 'Andrew Moses',
-    role: 'Front-end Engineer',
+    role: 'Software Engineer',
     imageUrl: '/assets/img/andrew.jpg',
-    bio: 'Ultricies massa malesuada viverra cras lobortis. Tempor orci hac ligula dapibus mauris sit ut eu. Eget turpis urna maecenas cras. Nisl dictum.',
+    bio: "Hey there! I'm a Software Engineer currently focused on front-end experimentation, a tutor for full-stack boot camp students, and an avid JavaScript enthusiast.",
+    longBio: [
+      'Software Engineer currently focused on front-end experimentation, a tutor for full-stack boot camp students, and an avid JavaScript enthusiast.',
+      'I made the decision to dive into software development in 2020 after a lengthy career in healthcare by enrolling in a coding bootcamp and quickly fell in love.',
+      'Since my completion of the program, I landed a position as Software Engineer at an organization I could not be happier to be a part of, and have never looked back.',
+      "While my focus these days is front end development and experimentation, I'm constantly seeking to expand my coding horizons across the stack and across languages.",
+    ],
     linkedin: 'https://www.linkedin.com/in/andrewjmoses',
     github: 'https://github.com/andrewmosesdrive',
   },
@@ -184,5 +191,5 @@ function AboutPage() {
     </div>
   );
 }
-
-export default withLayout(AboutPage);
+const pageType = 'About Us';
+export default withLayout(AboutPage, pageType);

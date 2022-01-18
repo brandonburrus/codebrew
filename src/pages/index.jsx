@@ -1,14 +1,12 @@
 import React from 'react';
 import Hero from '../components/Hero';
 import LatestEpisodes from '../components/LatestEpisodes';
-import Navbar from '../components/Navbar';
 import PodcastPlatforms from '../components/PodcastPlatforms';
-import withFooter from '../layout/withFooter';
+import withLayout from '../layout/withLayout';
 
 function HomePage() {
   return (
     <div className='bg-white'>
-      <Navbar />
       <main>
         <Hero />
         <PodcastPlatforms />
@@ -17,5 +15,5 @@ function HomePage() {
     </div>
   );
 }
-
-export default withFooter(HomePage);
+const pageType = 'Home';
+export default withLayout(HomePage, pageType);
