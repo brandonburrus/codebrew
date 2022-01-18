@@ -18,10 +18,9 @@ const people = [
     imageUrl: '/assets/img/brandon.jpg',
     bio: "Hello! I'm a developer specializing in Cloud DevOps who's passionate about creating user experiences, building products, and solving real-world problems!",
     longBio: [
-      'Software Developer and DevOps Engineer passionate about creating user experiences, building products, and solving real-world problems. Aspiring Software Solutions and DevOps Architect and currently a highly skilled Full-Stack Software Developer and DevOps Engineer using JavaScript/TypeScript, Python, and Java with Kubernetes, AWS, and GCP.',
-      'In 2019 I made the decision to attend a Coding Bootcamp instead of going down the traditional College education route. I was 18 at the time, and was feeling a tremendous amount of pressure to "Do what everyone else does!" But I\'ve never been one to do something just because of tradition, and have always considered myself an out-of-the-box thinker.',
-      "While it was difficult and challenging at every turn, I can now look back and say that this was one of the best decision's I've ever made. I quickly launched my career as a developer in the software development industry afterwards, and have been working hard ever since to continue to grow my skillset as an engineer!",
-      'Currently working as a Platform Engineer with a focus on mastering AWS and GCP Cloud Native-driven solutions and architecture whilst continuing to deepen my existing skillset as a Software Developer and DevOps Engineer.',
+      "Software Developer and DevOps Engineer specializing in Cloud Native applications and architectures. I'm an aspiring Solutions/DevOps Architect and currently am working as a Platform Engineer with experience in JavaScript/TypeScript, Python, Java, Go, K8s, AWS, and GCP.",
+      "I graduated a coding bootcamp in 2019, and since then have collected several certifications relating to Cloud and DevOps! I've worked at a variety of places since then, ranging from large Fintech enterprises to small startup-scale companies.",
+      'My hobbies (aside from coding) include cooking, playing guitar, reading, and playing video games!',
     ],
     linkedin: 'https://www.linkedin.com/in/brandon-burrus',
     github: 'https://github.com/brandonburrus',
