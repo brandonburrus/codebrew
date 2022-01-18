@@ -3,34 +3,28 @@ import {
   FaFacebook as Facebook,
   FaInstagram as Instagram,
   FaTwitter as Twitter,
-  FaGithub as GitHub,
 } from 'react-icons/fa';
 
 const navigation = {
   social: [
     {
       name: 'Facebook',
-      href: '#',
+      href: 'https://www.instagram.com/codebrew_podcast/',
       icon: Facebook,
     },
     {
       name: 'Instagram',
-      href: '#',
+      href: 'https://www.instagram.com/codebrew_podcast/',
       icon: Instagram,
     },
     {
       name: 'Twitter',
-      href: '#',
+      href: 'https://twitter.com/codebrewpodcast',
       icon: Twitter,
     },
     {
-      name: 'GitHub',
-      href: '#',
-      icon: GitHub,
-    },
-    {
       name: 'Reddit',
-      href: '#',
+      href: 'https://www.reddit.com/r/codebrew/',
       icon: Reddit,
     },
   ],
