@@ -47,5 +47,5 @@ function AllEpisodesPage() {
     </div>
   );
 }
-
-export default withLayout(AllEpisodesPage);
+const pageType = 'Episodes';
+export default withLayout(AllEpisodesPage, pageType);
