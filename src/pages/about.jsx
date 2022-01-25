@@ -9,6 +9,7 @@ const people = [
     name: 'Andrew Moses',
     role: 'Software Engineer',
     imageUrl: '/assets/img/andrew.jpg',
+    imageAlt: 'Andrew Moses',
     bio: "Hey there! I'm a Software Engineer currently focused on front-end experimentation, a tutor for full-stack boot camp students, and an avid JavaScript enthusiast.",
     longBio: [
       'Software Engineer currently focused on front-end experimentation, a tutor for full-stack boot camp students, and an avid JavaScript enthusiast.',
@@ -23,6 +24,7 @@ const people = [
     name: 'Brandon Burrus',
     role: 'DevOps Engineer',
     imageUrl: '/assets/img/brandon.jpg',
+    imageAlt: 'Brandon Burrus',
     bio: "Hello! I'm a developer specializing in Cloud DevOps who's passionate about creating user experiences, building products, and solving real-world problems!",
     longBio: [
       "Software Developer and DevOps Engineer specializing in Cloud Native applications and architectures. I'm an aspiring Solutions/DevOps Architect and currently am working as a Platform Engineer with experience in JavaScript/TypeScript, Python, Java, Go, K8s, AWS, and GCP.",
@@ -36,6 +38,7 @@ const people = [
     name: 'Dane Burns',
     role: 'Full-stack Engineer',
     imageUrl: '/assets/img/dane.jpg',
+    imageAlt: 'Dane Burns',
     bio: 'Ultricies massa malesuada viverra cras lobortis. Tempor orci hac ligula dapibus mauris sit ut eu. Eget turpis urna maecenas cras. Nisl dictum.',
     linkedin: 'https://www.linkedin.com/in/dane-burns-06b0b634',
     github: 'https://github.com/daneburns',
@@ -44,6 +47,7 @@ const people = [
     name: 'Jake Kile',
     role: 'Back-end Engineer',
     imageUrl: '/assets/img/jake.jpg',
+    imageAlt: 'Jake Kile',
     bio: 'Ultricies massa malesuada viverra cras lobortis. Tempor orci hac ligula dapibus mauris sit ut eu. Eget turpis urna maecenas cras. Nisl dictum.',
     linkedin: 'https://www.linkedin.com/in/jakekile',
     github: 'https://github.com/jkile',
@@ -52,6 +56,7 @@ const people = [
     name: 'Joseph Jepson',
     role: 'Front-end Engineer',
     imageUrl: '/assets/img/joseph.jpg',
+    imageAlt: 'Joseph Jepson',
     bio: "Howdy! I'm currently working as a front-end developer with a background in the non-profit industry.",
     longBio: [
       'Full-Stack Developer with experience in solving real-world problems by building scalable solutions and user-friendly applications. I consider myself a lifelong student and am on a journey of constantly seeking growth opportunities.',
@@ -145,7 +150,7 @@ function AboutPage() {
                     <img
                       className='object-cover shadow-lg rounded-lg'
                       src={person.imageUrl}
-                      alt=''
+                      alt={person.imageAlt}
                     />
                   </div>
                   <div className='sm:col-span-2'>
