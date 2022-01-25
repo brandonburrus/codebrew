@@ -7,7 +7,7 @@ import withLayout from '../layout/withLayout';
  */
 function AllEpisodesPage() {
   return (
-    <div className='bg-gray-900 py-8 flex-grow'>
+    <div className='bg-gray-900 py-8 min-h-screen'>
       <div className='max-w-4xl mx-auto'>
         <div className='grid grid-cols-1 gap-4 px-4'>
           {Object.entries(episodes).map(([slug, episode]) => (
