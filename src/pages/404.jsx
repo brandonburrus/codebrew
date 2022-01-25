@@ -3,7 +3,7 @@ import withLayout from '../layout/withLayout';
 
 function Custom404() {
   return (
-    <div className='bg-white'>
+    <div className='bg-white h-screen'>
       <div className='flex flex-col justify-center items-center px-4 md:px-8 text-center h-full my-2 md:my-24'>
         <h1 className='text-2xl'>
           Oops, our bad. Looks like you found a page that doesn't exist (yet).

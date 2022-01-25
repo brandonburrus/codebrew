@@ -9,7 +9,7 @@ const navigation = {
   social: [
     {
       name: 'Facebook',
-      href: 'https://www.instagram.com/codebrew_podcast/',
+      href: 'https://www.facebook.com/Codebrew-Podcast-103359838776064',
       icon: Facebook,
     },
     {

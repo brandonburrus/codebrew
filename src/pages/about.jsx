@@ -2,7 +2,6 @@ import { useState, useRef, Fragment } from 'react';
 import withLayout from '../layout/withLayout';
 import { FaLinkedin as LinkedIn, FaTwitter as Twitter, FaGithub as GitHub } from 'react-icons/fa';
 import { Dialog, Transition } from '@headlessui/react';
-import Navbar from '../components/Navbar';
 
 const people = [
   {
