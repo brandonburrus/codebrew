@@ -20,7 +20,7 @@ function AllEpisodesPage() {
                   <img
                     className='h-32 w-32 md:h-44 md:w-44 rounded-md'
                     src='/podcast-artwork.jpg'
-                    alt=''
+                    alt='Podcast Artwork'
                   />
                   <div className='absolute inset-0 bg-indigo-800 mix-blend-overlay rounded-md' />
                 </a>
