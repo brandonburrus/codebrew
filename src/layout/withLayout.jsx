@@ -1,15 +1,16 @@
 import Footer from '../components/Footer';
 import Navbar from '../components/Navbar';
-
+import HeadComponent from '../components/Head';
 /**
  * TODO: Add docs
  */
-export default function withLayout(Component) {
+export default function withLayout(Component, pageType) {
   return props => {
     return (
       <main className='flex flex-col min-h-screen'>
-        <Navbar />
-        <div className='flex flex-grow relative'>
+        <HeadComponent />
+        <Navbar pageType={pageType} />
+        <div>
           <Component {...props} />
         </div>
         <Footer />

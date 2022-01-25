@@ -6,9 +6,10 @@ import { BiCoffee as CoffeeIcon } from 'react-icons/bi';
 const navigation = [
   { name: 'Episodes', href: '/episodes' },
   { name: 'About Us', href: '/about' },
+  { name: 'Home', href: '/' },
 ];
 
-function Navbar() {
+function Navbar({ pageType }) {
   return (
     <Popover className='relative bg-white'>
       <div className='flex flex-row-reverse items-center max-w-7xl mx-auto px-4 py-6 sm:px-6 md:justify-start md:space-x-10 lg:px-8'>
@@ -20,15 +21,25 @@ function Navbar() {
           </Popover.Button>
         </div>
         <div className='hidden md:flex items-center justify-center md:flex-1 lg:w-0'>
-          {navigation.map(item => (
-            <a
-              key={item.name}
-              href={item.href}
-              className='text-base font-medium text-gray-500 hover:text-indigo-600 mr-4'
-            >
-              {item.name}
-            </a>
-          ))}
+          {navigation.map(item =>
+            item.name !== pageType ? (
+              <a
+                key={item.name}
+                href={item.href}
+                className='text-base font-medium text-gray-500 hover:text-indigo-600 mr-4'
+              >
+                {item.name}
+              </a>
+            ) : (
+              <a
+                key={item.name}
+                href={item.href}
+                className='text-base font-medium text-indigo-600 hover:text-indigo-600 mr-4'
+              >
+                {item.name}
+              </a>
+            )
+          )}
         </div>
       </div>
 
@@ -63,15 +74,25 @@ function Navbar() {
             </div>
             <div className='py-6 px-5'>
               <div className='grid grid-cols-2 gap-4'>
-                {navigation.map(item => (
-                  <a
-                    key={item.name}
-                    href={item.href}
-                    className='text-base font-medium text-gray-900 hover:text-gray-700'
-                  >
-                    {item.name}
-                  </a>
-                ))}
+                {navigation.map(item =>
+                  item.name !== pageType ? (
+                    <a
+                      key={item.name}
+                      href={item.href}
+                      className='text-base font-medium text-gray-900 hover:text-gray-700'
+                    >
+                      {item.name}
+                    </a>
+                  ) : (
+                    <a
+                      key={item.name}
+                      href={item.href}
+                      className='text-base font-medium text-gray-700 hover:text-gray-700'
+                    >
+                      {item.name}
+                    </a>
+                  )
+                )}
               </div>
             </div>
           </div>

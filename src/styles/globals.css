@@ -1,3 +1,12 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* temporary fix for header weirdness */
+#__next
+  > main
+  > div.relative.bg-white
+  > div
+  > div.hidden.md\:flex.items-center.justify-center.md\:flex-1.lg\:w-0 {
+  margin-left: 0;
+}

@@ -6,9 +6,16 @@ import { Dialog, Transition } from '@headlessui/react';
 const people = [
   {
     name: 'Andrew Moses',
-    role: 'Front-end Engineer',
+    role: 'Software Engineer',
     imageUrl: '/assets/img/andrew.jpg',
-    bio: 'Ultricies massa malesuada viverra cras lobortis. Tempor orci hac ligula dapibus mauris sit ut eu. Eget turpis urna maecenas cras. Nisl dictum.',
+    imageAlt: 'Andrew Moses',
+    bio: "Hey there! I'm a Software Engineer currently focused on front-end experimentation, a tutor for full-stack boot camp students, and an avid JavaScript enthusiast.",
+    longBio: [
+      'Software Engineer currently focused on front-end experimentation, a tutor for full-stack boot camp students, and an avid JavaScript enthusiast.',
+      'I made the decision to dive into software development in 2020 after a lengthy career in healthcare by enrolling in a coding bootcamp and quickly fell in love.',
+      'Since my completion of the program, I landed a position as Software Engineer at an organization I could not be happier to be a part of, and have never looked back.',
+      "While my focus these days is front end development and experimentation, I'm constantly seeking to expand my coding horizons across the stack and across languages.",
+    ],
     linkedin: 'https://www.linkedin.com/in/andrewjmoses',
     github: 'https://github.com/andrewmosesdrive',
   },
@@ -16,12 +23,12 @@ const people = [
     name: 'Brandon Burrus',
     role: 'DevOps Engineer',
     imageUrl: '/assets/img/brandon.jpg',
+    imageAlt: 'Brandon Burrus',
     bio: "Hello! I'm a developer specializing in Cloud DevOps who's passionate about creating user experiences, building products, and solving real-world problems!",
     longBio: [
-      'Software Developer and DevOps Engineer passionate about creating user experiences, building products, and solving real-world problems. Aspiring Software Solutions and DevOps Architect and currently a highly skilled Full-Stack Software Developer and DevOps Engineer using JavaScript/TypeScript, Python, and Java with Kubernetes, AWS, and GCP.',
-      'In 2019 I made the decision to attend a Coding Bootcamp instead of going down the traditional College education route. I was 18 at the time, and was feeling a tremendous amount of pressure to "Do what everyone else does!" But I\'ve never been one to do something just because of tradition, and have always considered myself an out-of-the-box thinker.',
-      "While it was difficult and challenging at every turn, I can now look back and say that this was one of the best decision's I've ever made. I quickly launched my career as a developer in the software development industry afterwards, and have been working hard ever since to continue to grow my skillset as an engineer!",
-      'Currently working as a Platform Engineer with a focus on mastering AWS and GCP Cloud Native-driven solutions and architecture whilst continuing to deepen my existing skillset as a Software Developer and DevOps Engineer.',
+      "Software Developer and DevOps Engineer specializing in Cloud Native applications and architectures. I'm an aspiring Solutions/DevOps Architect and currently am working as a Platform Engineer with experience in JavaScript/TypeScript, Python, Java, Go, K8s, AWS, and GCP.",
+      "I graduated a coding bootcamp in 2019, and since then have collected several certifications relating to Cloud and DevOps! I've worked at a variety of places since then, ranging from large Fintech enterprises to small startup-scale companies.",
+      'My hobbies (aside from coding) include cooking, playing guitar, reading, and playing video games!',
     ],
     linkedin: 'https://www.linkedin.com/in/brandon-burrus',
     github: 'https://github.com/brandonburrus',
@@ -30,6 +37,7 @@ const people = [
     name: 'Dane Burns',
     role: 'Full-stack Engineer',
     imageUrl: '/assets/img/dane.jpg',
+    imageAlt: 'Dane Burns',
     bio: 'Ultricies massa malesuada viverra cras lobortis. Tempor orci hac ligula dapibus mauris sit ut eu. Eget turpis urna maecenas cras. Nisl dictum.',
     linkedin: 'https://www.linkedin.com/in/dane-burns-06b0b634',
     github: 'https://github.com/daneburns',
@@ -38,6 +46,7 @@ const people = [
     name: 'Jake Kile',
     role: 'Back-end Engineer',
     imageUrl: '/assets/img/jake.jpg',
+    imageAlt: 'Jake Kile',
     bio: 'Ultricies massa malesuada viverra cras lobortis. Tempor orci hac ligula dapibus mauris sit ut eu. Eget turpis urna maecenas cras. Nisl dictum.',
     linkedin: 'https://www.linkedin.com/in/jakekile',
     github: 'https://github.com/jkile',
@@ -46,10 +55,15 @@ const people = [
     name: 'Joseph Jepson',
     role: 'Front-end Engineer',
     imageUrl: '/assets/img/joseph.jpg',
-    bio: 'Ultricies massa malesuada viverra cras lobortis. Tempor orci hac ligula dapibus mauris sit ut eu. Eget turpis urna maecenas cras. Nisl dictum.',
+    imageAlt: 'Joseph Jepson',
+    bio: "Howdy! I'm currently working as a front-end developer with a background in the non-profit industry.",
+    longBio: [
+      'Full-Stack Developer with experience in solving real-world problems by building scalable solutions and user-friendly applications. I consider myself a lifelong student and am on a journey of constantly seeking growth opportunities.',
+      'I recently earned my certificate from the University of Arizona Coding Bootcamp in Full-Stack Web Development. Experienced in creating responsive web applications utilizing HTML, CSS, JavaScript, React, Express, Node.js, MySQL, and MongoDB. I am working on learning Go currently!',
+      'In my free time I enjoy watching (good and bad) movies, and mostly garbage-tier tv. I like to play video games occasionally, and cozying up to a good book. If I make it outside during the week, I might be hiking and trying to snap some photos!',
+    ],
     linkedin: 'https://www.linkedin.com/in/josephjepson',
     github: 'https://github.com/alligatormonday',
-    twitter: 'https://twitter.com/KillYourServers',
   },
 ];
 
@@ -135,7 +149,7 @@ function AboutPage() {
                     <img
                       className='object-cover shadow-lg rounded-lg'
                       src={person.imageUrl}
-                      alt=''
+                      alt={person.imageAlt}
                     />
                   </div>
                   <div className='sm:col-span-2'>
@@ -181,5 +195,5 @@ function AboutPage() {
     </div>
   );
 }
-
-export default withLayout(AboutPage);
+const pageType = 'About Us';
+export default withLayout(AboutPage, pageType);
