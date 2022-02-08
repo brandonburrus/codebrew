@@ -2,6 +2,7 @@ import { Fragment } from 'react';
 import { Popover, Transition } from '@headlessui/react';
 import { MenuIcon, XIcon } from '@heroicons/react/outline';
 import { BiCoffee as CoffeeIcon } from 'react-icons/bi';
+import Link from 'next/link';
 
 const navigation = [
   { name: 'Episodes', href: '/episodes' },
@@ -23,21 +24,25 @@ function Navbar({ pageType }) {
         <div className='hidden md:flex items-center justify-center md:flex-1 lg:w-0'>
           {navigation.map(item =>
             item.name !== pageType ? (
-              <a
-                key={item.name}
-                href={item.href}
-                className='text-base font-medium text-gray-500 hover:text-indigo-600 mr-4'
-              >
-                {item.name}
-              </a>
+              <Link href={item.href}>
+                <a
+                  key={item.name}
+                  href={item.href}
+                  className='text-base font-medium text-gray-500 hover:text-indigo-600 mr-4'
+                >
+                  {item.name}
+                </a>
+              </Link>
             ) : (
-              <a
-                key={item.name}
-                href={item.href}
-                className='text-base font-medium text-indigo-600 hover:text-indigo-600 mr-4'
-              >
-                {item.name}
-              </a>
+              <Link href={item.href}>
+                <a
+                  key={item.name}
+                  href={item.href}
+                  className='text-base font-medium text-indigo-600 hover:text-indigo-600 mr-4'
+                >
+                  {item.name}
+                </a>
+              </Link>
             )
           )}
         </div>
@@ -60,9 +65,11 @@ function Navbar({ pageType }) {
             <div className='pt-5 pb-6 px-5'>
               <div className='flex items-center justify-between'>
                 <div>
-                  <a href='/'>
-                    <CoffeeIcon className='h-8 w-auto text-indigo-500' />
-                  </a>
+                  <Link href='/'>
+                    <a href='/'>
+                      <CoffeeIcon className='h-8 w-auto text-indigo-500' />
+                    </a>
+                  </Link>
                 </div>
                 <div className='-mr-2'>
                   <Popover.Button className='bg-white rounded-md p-2 inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500'>
@@ -76,21 +83,25 @@ function Navbar({ pageType }) {
               <div className='grid grid-cols-2 gap-4'>
                 {navigation.map(item =>
                   item.name !== pageType ? (
-                    <a
-                      key={item.name}
-                      href={item.href}
-                      className='text-base font-medium text-gray-900 hover:text-gray-700'
-                    >
-                      {item.name}
-                    </a>
+                    <Link href={item.href}>
+                      <a
+                        key={item.name}
+                        href={item.href}
+                        className='text-base font-medium text-gray-900 hover:text-gray-700'
+                      >
+                        {item.name}
+                      </a>
+                    </Link>
                   ) : (
-                    <a
-                      key={item.name}
-                      href={item.href}
-                      className='text-base font-medium text-gray-700 hover:text-gray-700'
-                    >
-                      {item.name}
-                    </a>
+                    <Link href={item.href}>
+                      <a
+                        key={item.name}
+                        href={item.href}
+                        className='text-base font-medium text-gray-700 hover:text-gray-700'
+                      >
+                        {item.name}
+                      </a>
+                    </Link>
                   )
                 )}
               </div>

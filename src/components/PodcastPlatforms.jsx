@@ -5,6 +5,7 @@ import {
   SiStitcher as StitcherIcon,
   SiTunein as TuneInIcon,
 } from 'react-icons/si';
+import ServiceIcon from './ServiceIcon';
 
 export default function PodcastPlatforms() {
   return (
@@ -13,27 +14,27 @@ export default function PodcastPlatforms() {
         <div className='mt-6 grid grid-cols-5 gap-8'>
           <div className='col-span-1 flex justify-center'>
             <a href='/'>
-              <ApplePodcastsIcon className='h-8 md:h-10 lg:h-12 w-auto text-gray-500 hover:text-purple-400' />
+              <ServiceIcon Icon={ApplePodcastsIcon} color='blue' href='/' />
             </a>
           </div>
           <div className='col-span-1 flex justify-center'>
             <a href='/'>
-              <SpotifyIcon className='h-8 md:h-10 lg:h-12 w-auto text-gray-500 hover:text-green-400' />
+              <ServiceIcon Icon={SpotifyIcon} color='green' href='/' />
             </a>
           </div>
           <div className='col-span-1 flex justify-center'>
             <a href='/'>
-              <GooglePodcastsIcon className='h-8 md:h-10 lg:h-12 w-auto text-gray-500 hover:text-blue-500' />
+              <ServiceIcon Icon={GooglePodcastsIcon} color='blue' href='/' />
             </a>
           </div>
           <div className='col-span-1 flex justify-center'>
             <a href='/'>
-              <StitcherIcon className='h-8 md:h-10 lg:h-12 w-auto text-gray-500 hover:text-yellow-500' />
+              <ServiceIcon Icon={StitcherIcon} color='yellow' href='/' />
             </a>
           </div>
           <div className='col-span-1 flex justify-center'>
             <a href='/'>
-              <TuneInIcon className='h-8 md:h-10 lg:h-12 w-auto text-gray-500 hover:text-blue-800' />
+              <ServiceIcon Icon={TuneInIcon} color='blue' href='/' />
             </a>
           </div>
         </div>
