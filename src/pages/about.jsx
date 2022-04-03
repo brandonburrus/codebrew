@@ -21,12 +21,12 @@ const people = [
   },
   {
     name: 'Brandon Burrus',
-    role: 'DevOps Engineer',
+    role: 'Software Engineer',
     imageUrl: '/assets/img/brandon.jpg',
     imageAlt: 'Brandon Burrus',
     bio: "Hello! I'm a developer specializing in Cloud DevOps who's passionate about creating user experiences, building products, and solving real-world problems!",
     longBio: [
-      "Software Developer and DevOps Engineer specializing in Cloud Native applications and architectures. I'm an aspiring Solutions/DevOps Architect and currently am working as a Platform Engineer with experience in JavaScript/TypeScript, Python, Java, Go, K8s, AWS, and GCP.",
+      'Software Engineer with a focus on Cloud DevOps - passionate about creating user experiences, building products, and solving real-world problems. Skilled in Application/Product Development, Cloud Native Software Architecture, DevOps, Site Reliability Engineering, Infrastructure as Code, and Security.',
       "I graduated a coding bootcamp in 2019, and since then have collected several certifications relating to Cloud and DevOps! I've worked at a variety of places since then, ranging from large Fintech enterprises to small startup-scale companies.",
       'My hobbies (aside from coding) include cooking, playing guitar, reading, and playing video games!',
     ],
@@ -38,7 +38,7 @@ const people = [
     role: 'Full-stack Engineer',
     imageUrl: '/assets/img/dane.jpg',
     imageAlt: 'Dane Burns',
-    bio: 'Ultricies massa malesuada viverra cras lobortis. Tempor orci hac ligula dapibus mauris sit ut eu. Eget turpis urna maecenas cras. Nisl dictum.',
+    bio: "Brandon put this placeholder here because I havn't fill my bio out yet",
     linkedin: 'https://www.linkedin.com/in/dane-burns-06b0b634',
     github: 'https://github.com/daneburns',
   },
@@ -47,7 +47,7 @@ const people = [
     role: 'Back-end Engineer',
     imageUrl: '/assets/img/jake.jpg',
     imageAlt: 'Jake Kile',
-    bio: 'Ultricies massa malesuada viverra cras lobortis. Tempor orci hac ligula dapibus mauris sit ut eu. Eget turpis urna maecenas cras. Nisl dictum.',
+    bio: "Brandon put this placeholder here because I havn't fill my bio out yet",
     linkedin: 'https://www.linkedin.com/in/jakekile',
     github: 'https://github.com/jkile',
   },
@@ -73,15 +73,15 @@ function AboutPage() {
   const cancelButtonRef = useRef(null);
 
   return (
-    <div className='bg-white max-w-7xl mx-auto'>
+    <div className='mx-auto bg-white max-w-7xl'>
       <Transition.Root show={open} as={Fragment}>
         <Dialog
           as='div'
-          className='fixed z-10 inset-0 overflow-y-auto'
+          className='fixed inset-0 z-10 overflow-y-auto'
           initialFocus={cancelButtonRef}
           onClose={setOpen}
         >
-          <div className='flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0'>
+          <div className='flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0'>
             <Transition.Child
               as={Fragment}
               enter='ease-out duration-300'
@@ -107,16 +107,16 @@ function AboutPage() {
               leaveFrom='opacity-100 translate-y-0 sm:scale-100'
               leaveTo='opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95'
             >
-              <div className='inline-block align-middle bg-white rounded-lg px-4 pt-5 pb-4 text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:max-w-lg sm:w-full sm:p-6 lg:max-w-3xl'>
+              <div className='inline-block px-4 pt-5 pb-4 overflow-hidden text-left align-middle bg-white rounded-lg shadow-xl transform transition-all sm:my-8 sm:max-w-lg sm:w-full sm:p-6 lg:max-w-3xl'>
                 <div className='sm:flex sm:items-start'>
                   <div className='mt-3 text-left sm:mt-0 sm:ml-4 sm:text-left'>
-                    <Dialog.Title as='h3' className='text-lg leading-6 font-medium text-gray-900'>
+                    <Dialog.Title as='h3' className='text-lg font-medium text-gray-900 leading-6'>
                       <p className='text-2xl'>{activePerson?.name}</p>
                       <p className='text-lg text-indigo-600'>{activePerson?.role}</p>
                     </Dialog.Title>
                     <div className='mt-2'>
                       {activePerson?.longBio?.map((bio, idx) => (
-                        <p key={String(idx)} className='text-sm text-gray-500 mb-4'>
+                        <p key={String(idx)} className='mb-4 text-sm text-gray-500'>
                           {bio}
                         </p>
                       ))}
@@ -126,7 +126,7 @@ function AboutPage() {
                 <div className='mt-5 sm:mt-4 sm:flex sm:flex-row-reverse'>
                   <button
                     type='button'
-                    className='mt-3 w-full inline-flex justify-center rounded-md border border-gray-300 shadow-sm px-4 py-2 bg-white text-base font-medium text-gray-700 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-600 sm:mt-0 sm:w-auto sm:text-sm'
+                    className='inline-flex justify-center w-full px-4 py-2 mt-3 text-base font-medium text-gray-700 bg-white border border-gray-300 rounded-md shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-600 sm:mt-0 sm:w-auto sm:text-sm'
                     onClick={() => setOpen(false)}
                     ref={cancelButtonRef}
                   >
@@ -138,7 +138,7 @@ function AboutPage() {
           </div>
         </Dialog>
       </Transition.Root>
-      <div className='mx-auto pt-6 pb-20 px-4 max-w-7xl sm:px-6 lg:px-8'>
+      <div className='px-4 pt-6 pb-20 mx-auto max-w-7xl sm:px-6 lg:px-8'>
         <div className='space-y-12'>
           <h2 className='text-3xl font-extrabold tracking-tight sm:text-4xl'>Meet the Gang!</h2>
           <ul className='space-y-12 lg:grid lg:grid-cols-2 lg:items-start lg:gap-x-8 lg:gap-y-12 lg:space-y-0'>
@@ -147,29 +147,31 @@ function AboutPage() {
                 <div className='space-y-4 sm:grid sm:grid-cols-3 sm:gap-6 sm:space-y-0 lg:gap-8'>
                   <div className='h-0 aspect-w-3 aspect-h-2 sm:aspect-w-3 sm:aspect-h-4'>
                     <img
-                      className='object-cover shadow-lg rounded-lg'
+                      className='object-cover rounded-lg shadow-lg'
                       src={person.imageUrl}
                       alt={person.imageAlt}
                     />
                   </div>
                   <div className='sm:col-span-2'>
                     <div className='space-y-4'>
-                      <div className='leading-6 font-medium space-y-1'>
+                      <div className='font-medium leading-6 space-y-1'>
                         <h3 className='text-2xl'>{person.name}</h3>
-                        <p className='text-indigo-600 text-lg'>{person.role}</p>
+                        <p className='text-lg text-indigo-600'>{person.role}</p>
                       </div>
                       <div className='text-lg'>
-                        <p className='text-gray-500 mb-1'>{person.bio}</p>
-                        <button
-                          onClick={() => {
-                            setActivePerson(person);
-                            setOpen(true);
-                          }}
-                          type='button'
-                          className='text-indigo-600 text-sm'
-                        >
-                          Read More
-                        </button>
+                        <p className='mb-1 text-gray-500'>{person.bio}</p>
+                        {person.longBio && (
+                          <button
+                            onClick={() => {
+                              setActivePerson(person);
+                              setOpen(true);
+                            }}
+                            type='button'
+                            className='text-indigo-600 text-sm'
+                          >
+                            Read More
+                          </button>
+                        )}
                       </div>
                       <div className='flex flex-row items-center space-x-4'>
                         <a className='text-gray-400 hover:text-indigo-600' href={person.linkedin}>

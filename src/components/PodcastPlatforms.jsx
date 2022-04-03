@@ -10,24 +10,24 @@ import ServiceIcon from './ServiceIcon';
 export default function PodcastPlatforms() {
   return (
     <div className='bg-gray-100'>
-      <div className='max-w-7xl mx-auto py-4 pb-12 px-4 sm:px-6 lg:px-8'>
+      <div className='px-4 py-4 pb-12 mx-auto max-w-7xl sm:px-6 lg:px-8'>
         <div className='mt-6 grid grid-cols-5 gap-8'>
-          <div className='col-span-1 flex justify-center'>
+          <div className='flex justify-center col-span-1'>
             <a href='/'>
               <ServiceIcon Icon={ApplePodcastsIcon} color='blue' href='/' />
             </a>
           </div>
-          <div className='col-span-1 flex justify-center'>
+          <div className='flex justify-center col-span-1'>
             <a href='/'>
               <ServiceIcon Icon={SpotifyIcon} color='green' href='/' />
             </a>
           </div>
-          <div className='col-span-1 flex justify-center'>
+          <div className='flex justify-center col-span-1'>
             <a href='/'>
               <ServiceIcon Icon={GooglePodcastsIcon} color='blue' href='/' />
             </a>
           </div>
-          <div className='col-span-1 flex justify-center'>
+          <div className='flex justify-center col-span-1'>
             <a href='/'>
               <ServiceIcon Icon={StitcherIcon} color='yellow' href='/' />
             </a>
@@ -38,9 +38,6 @@ export default function PodcastPlatforms() {
             </a>
           </div>
         </div>
-        <p className='text-center text-sm font-semibold uppercase text-gray-500 tracking-wide pt-10'>
-          Listen now on your favorite podcast platform
-        </p>
       </div>
     </div>
   );

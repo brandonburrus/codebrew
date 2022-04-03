@@ -1,14 +1,26 @@
 {
-  "this-is-a-test": {
-    "title": "This is a test",
-    "description": "Test",
-    "episode": 0,
-    "audioUrl": "https://episodes.codebrew.fm/test.mp3",
-    "date": 1591588740967,
-    "guid": "this-is-a-test-0",
-    "duration": 27,
+  "should-you-go-to-a-coding-bootcamp": {
+    "title": "Should you go to a Coding Bootcamp?",
+    "description": "Welcome to the Code Brew Podcast! This week the gang introduces themselves and have a discussion about going to a Coding Bootcamp as compared to going to college or being completely self taught.",
+    "episode": 1,
+    "audioUrl": "https://episodes.codebrew.fm/0001-should-you-go-to-coding-bootcamp.mp3",
+    "date": "April 1, 2022",
+    "guid": "should-you-go-to-a-coding-bootcamp-1",
+    "duration": 4488,
     "markup": {
-      "__html": "<h2 id=\"show-notes\">Show Notes</h2>\n<ul>\n<li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quis repellendus sapiente sed numquam, </li>\n<li>possimus dolor officiis sit odio mollitia doloremque officia libero consequuntur incidunt! </li>\n<li>dicta ratione ad maxime excepturi. Lorem ipsum, dolor sit amet consectetur adipisicing elit. </li>\n</ul>\n"
+      "__html": "<p>The decision to go to a Coding Bootcamp is a big one. Join Andrew, Brandon, Dane, Joseph, and Jake\nas they talk about their experiences going through a Coding Bootcamp while comparing it to the\ntraditional college path or the complete self-taught path.</p>\n<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n<li>Jake Kile</li>\n</ul>\n"
+    }
+  },
+  "graduating-from-a-coding-bootcamp": {
+    "title": "Graduating from a Coding Bootcamp",
+    "description": "What does it take to graduate a Coding Bootcamp? This week we talk more about this, sharing practical tips and tricks to help get you through the bootcamp!",
+    "episode": 2,
+    "audioUrl": "https://episodes.codebrew.fm/0002-graduating-from-a-coding-bootcamp.mp3",
+    "date": "April 8, 2022",
+    "guid": "graduating-from-a-coding-bootcamp-2",
+    "duration": 3434,
+    "markup": {
+      "__html": "<p>If you&#39;ve decided to go to a Coding Bootcamp, it can feel overwhelming at first going through the\nextremely fast-paced environment! Andrew, Brandon, Dane, and Joseph talk about just that in this\nepisode, sharing their own experience and giving practical advice for things you can do to help get\nyou through the bootcamp!</p>\n<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
   }
 }

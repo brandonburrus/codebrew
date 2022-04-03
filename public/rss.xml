@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 11 Jan 2022 06:03:18 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 03 Apr 2022 21:17:08 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2021 Brandon Burrus]]></copyright>
@@ -38,16 +38,31 @@
         </itunes:category>
         <itunes:type>episodic</itunes:type>
         <item>
-            <title><![CDATA[This is a test]]></title>
-            <description><![CDATA[Test]]></description>
-            <link>this-is-a-test</link>
-            <guid isPermaLink="false">this-is-a-test-0</guid>
-            <pubDate>Mon, 08 Jun 2020 03:59:00 GMT</pubDate>
-            <enclosure url="https://episodes.codebrew.fm/test.mp3" length="0" type="audio/mpeg"/>
-            <itunes:episode>0</itunes:episode>
-            <itunes:title>This is a test</itunes:title>
-            <itunes:subtitle>Test</itunes:subtitle>
-            <itunes:duration>0:00:27</itunes:duration>
+            <title><![CDATA[Should you go to a Coding Bootcamp?]]></title>
+            <description><![CDATA[Welcome to the Code Brew Podcast! This week the gang introduces themselves and have a discussion about going to a Coding Bootcamp as compared to going to college or being completely self taught.]]></description>
+            <link>should-you-go-to-a-coding-bootcamp</link>
+            <guid isPermaLink="false">should-you-go-to-a-coding-bootcamp-1</guid>
+            <pubDate>Fri, 01 Apr 2022 07:00:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0001-should-you-go-to-coding-bootcamp.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>1</itunes:episode>
+            <itunes:title>Should you go to a Coding Bootcamp?</itunes:title>
+            <itunes:subtitle>Welcome to the Code Brew Podcast! This week the gang introduces themselves and have a discussion about going to a Coding Bootcamp as compared to going to college or being completely self taught.</itunes:subtitle>
+            <itunes:duration>1:14:48</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Graduating from a Coding Bootcamp]]></title>
+            <description><![CDATA[What does it take to graduate a Coding Bootcamp? This week we talk more about this, sharing practical tips and tricks to help get you through the bootcamp!]]></description>
+            <link>graduating-from-a-coding-bootcamp</link>
+            <guid isPermaLink="false">graduating-from-a-coding-bootcamp-2</guid>
+            <pubDate>Fri, 08 Apr 2022 07:00:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0002-graduating-from-a-coding-bootcamp.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>2</itunes:episode>
+            <itunes:title>Graduating from a Coding Bootcamp</itunes:title>
+            <itunes:subtitle>What does it take to graduate a Coding Bootcamp? This week we talk more about this, sharing practical tips and tricks to help get you through the bootcamp!</itunes:subtitle>
+            <itunes:duration>0:57:14</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork.jpg"/>
