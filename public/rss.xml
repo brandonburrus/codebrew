@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
     <channel>
         <title><![CDATA[Code Brew]]></title>
-        <description><![CDATA[TODO: Description]]></description>
+        <description><![CDATA[Software Engineering, Coding Bootcamps, and all things coding!]]></description>
         <link>https://codebrew.fm</link>
         <image>
             <url>https://codebrew.fm/podcast-artwork.jpg</url>
@@ -9,10 +9,10 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 03 Apr 2022 21:30:04 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 03 Apr 2022 21:50:01 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
-        <copyright><![CDATA[2021 Brandon Burrus]]></copyright>
+        <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
         <language><![CDATA[en]]></language>
         <managingEditor><![CDATA[Brandon Burrus]]></managingEditor>
         <webMaster><![CDATA[Brandon Burrus]]></webMaster>
@@ -21,10 +21,11 @@
         <category><![CDATA[Technology]]></category>
         <category><![CDATA[Web Development]]></category>
         <category><![CDATA[Software Engineering]]></category>
-        <itunes:subtitle>TODO: Subtitle</itunes:subtitle>
+        <category><![CDATA[Coding Bootcamp]]></category>
+        <itunes:subtitle>Software Engineering, Coding Bootcamps, and all things coding!</itunes:subtitle>
         <itunes:author>Andrew Moses, Brandon Burrus, Dane Burns, Jake Kile, Joseph Jepson</itunes:author>
         <itunes:keywords>html,html5,css,css3,js,javascript,webdevelopment,softwareengineering,codingbootcamp</itunes:keywords>
-        <itunes:summary>TODO: iTunes Summary</itunes:summary>
+        <itunes:summary>Andrew, Brandon, Dane, Jake, and Joseph talk all things Coding Bootcamps and Software Engineering!</itunes:summary>
         <itunes:explicit>yes</itunes:explicit>
         <itunes:owner>
             <itunes:name>Brandon Burrus</itunes:name>
@@ -42,7 +43,7 @@
             <description><![CDATA[Welcome to the Code Brew Podcast! This week the gang introduces themselves and have a discussion about going to a Coding Bootcamp as compared to going to college or being completely self taught.]]></description>
             <link>should-you-go-to-a-coding-bootcamp</link>
             <guid isPermaLink="false">should-you-go-to-a-coding-bootcamp-1</guid>
-            <pubDate>Fri, 01 Apr 2022 07:00:00 GMT</pubDate>
+            <pubDate>Fri, 01 Apr 2022 13:30:00 GMT</pubDate>
             <enclosure url="https://episodes.codebrew.fm/0001-should-you-go-to-coding-bootcamp.mp3" length="0" type="audio/mpeg"/>
             <itunes:episode>1</itunes:episode>
             <itunes:title>Should you go to a Coding Bootcamp?</itunes:title>
@@ -57,7 +58,7 @@
             <description><![CDATA[What does it take to graduate a Coding Bootcamp? This week we talk more about this, sharing practical tips and tricks to help get you through the bootcamp!]]></description>
             <link>graduating-from-a-coding-bootcamp</link>
             <guid isPermaLink="false">graduating-from-a-coding-bootcamp-2</guid>
-            <pubDate>Fri, 08 Apr 2022 07:00:00 GMT</pubDate>
+            <pubDate>Fri, 08 Apr 2022 13:30:00 GMT</pubDate>
             <enclosure url="https://episodes.codebrew.fm/0002-graduating-from-a-coding-bootcamp.mp3" length="0" type="audio/mpeg"/>
             <itunes:episode>2</itunes:episode>
             <itunes:title>Graduating from a Coding Bootcamp</itunes:title>
