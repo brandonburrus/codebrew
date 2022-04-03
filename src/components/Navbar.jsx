@@ -5,30 +5,30 @@ import { BiCoffee as CoffeeIcon } from 'react-icons/bi';
 import Link from 'next/link';
 
 const navigation = [
+  { name: 'Home', href: '/' },
   { name: 'Episodes', href: '/episodes' },
   { name: 'About Us', href: '/about' },
-  { name: 'Home', href: '/' },
 ];
 
 function Navbar({ pageType }) {
   return (
     <Popover className='relative bg-white'>
-      <div className='flex flex-row-reverse items-center max-w-7xl mx-auto px-4 py-6 sm:px-6 md:justify-start md:space-x-10 lg:px-8'>
+      <div className='flex flex-row-reverse items-center px-4 py-6 mx-auto max-w-7xl sm:px-6 md:justify-start md:space-x-10 lg:px-8'>
         <span className='sr-only'>Code Brew</span>
-        <div className='mr-2 my-2 md:hidden'>
-          <Popover.Button className='bg-white rounded-md p-2 inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500'>
+        <div className='my-2 mr-2 md:hidden'>
+          <Popover.Button className='inline-flex items-center justify-center p-2 text-gray-400 bg-white rounded-md hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500'>
             <span className='sr-only'>Open menu</span>
-            <MenuIcon className='h-6 w-6' aria-hidden='true' />
+            <MenuIcon className='w-6 h-6' aria-hidden='true' />
           </Popover.Button>
         </div>
-        <div className='hidden md:flex items-center justify-center md:flex-1 lg:w-0'>
+        <div className='items-center justify-center hidden md:flex md:flex-1 lg:w-0'>
           {navigation.map(item =>
             item.name !== pageType ? (
               <Link href={item.href}>
                 <a
                   key={item.name}
                   href={item.href}
-                  className='text-base font-medium text-gray-500 hover:text-indigo-600 mr-4'
+                  className='mr-4 text-base font-medium text-gray-500 hover:text-indigo-600'
                 >
                   {item.name}
                 </a>
@@ -38,7 +38,7 @@ function Navbar({ pageType }) {
                 <a
                   key={item.name}
                   href={item.href}
-                  className='text-base font-medium text-indigo-600 hover:text-indigo-600 mr-4'
+                  className='mr-4 text-base font-medium text-indigo-600 hover:text-indigo-600'
                 >
                   {item.name}
                 </a>
@@ -59,22 +59,22 @@ function Navbar({ pageType }) {
       >
         <Popover.Panel
           focus
-          className='absolute z-30 top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden'
+          className='absolute inset-x-0 top-0 z-30 p-2 transition transform origin-top-right md:hidden'
         >
-          <div className='rounded-lg shadow-lg ring-1 ring-black ring-opacity-5 bg-white divide-y-2 divide-gray-50'>
-            <div className='pt-5 pb-6 px-5'>
+          <div className='bg-white rounded-lg shadow-lg ring-1 ring-black ring-opacity-5 divide-y-2 divide-gray-50'>
+            <div className='px-5 pt-5 pb-6'>
               <div className='flex items-center justify-between'>
                 <div>
                   <Link href='/'>
                     <a href='/'>
-                      <CoffeeIcon className='h-8 w-auto text-indigo-500' />
+                      <CoffeeIcon className='w-auto h-8 text-indigo-500' />
                     </a>
                   </Link>
                 </div>
                 <div className='-mr-2'>
-                  <Popover.Button className='bg-white rounded-md p-2 inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500'>
+                  <Popover.Button className='inline-flex items-center justify-center p-2 text-gray-400 bg-white rounded-md hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500'>
                     <span className='sr-only'>Close menu</span>
-                    <XIcon className='h-6 w-6' aria-hidden='true' />
+                    <XIcon className='w-6 h-6' aria-hidden='true' />
                   </Popover.Button>
                 </div>
               </div>

@@ -2,9 +2,9 @@ import React from 'react';
 
 function EpisodeDescription(props) {
   return (
-    <div className='w-full relative py-16 bg-white overflow-hidden'>
+    <div className='relative w-full py-16 overflow-hidden bg-white'>
       <div className='hidden lg:block lg:absolute lg:inset-y-0 lg:h-full lg:w-full'>
-        <div className='relative h-full text-lg max-w-prose mx-auto' aria-hidden='true'>
+        <div className='relative h-full mx-auto text-lg max-w-prose' aria-hidden='true'>
           <svg
             className='absolute top-12 left-full transform translate-x-32'
             width={404}
@@ -92,25 +92,29 @@ function EpisodeDescription(props) {
         </div>
       </div>
       <div className='relative px-4 sm:px-6 lg:px-8'>
-        <div className='text-lg max-w-prose mx-auto'>
+        <div className='mx-auto text-lg max-w-prose'>
           <h1>
-            <span className='block text-base text-center text-indigo-600 font-semibold tracking-wide uppercase'>
+            <span className='block text-base font-semibold tracking-wide text-center text-indigo-600 uppercase'>
               Episode {props.episode.episode}
             </span>
-            <span className='mt-2 block text-3xl text-center leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl'>
+            <span className='block mt-3 text-3xl font-extrabold tracking-tight text-center text-gray-900 leading-8 sm:text-4xl'>
               {props.episode.title}
+            </span>
+            <span className='block mt-5 text-sm text-center text-gray-600'>
+              {props.episode.date}
             </span>
           </h1>
           <p className='mt-8 text-xl text-center text-gray-500 leading-8'>
             {props.episode.description}
           </p>
         </div>
-        <div className='mt-6 prose prose-indigo prose-lg text-gray-500 mx-auto'>
+        <div className='mx-auto mt-6 text-gray-500 prose prose-indigo prose-lg'>
           <div className='mx-auto'>
             <audio className='w-full rounded' controls>
               <source src={props.episode.audioUrl} type='audio/mpeg' />
             </audio>
           </div>
+          <h2 className='font-bold text-xl'>Show Notes</h2>
           <div className='text'>
             {/* eslint-disable-next-line react/no-danger */}
             <div dangerouslySetInnerHTML={props.episode.markup} />
