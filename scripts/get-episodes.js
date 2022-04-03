@@ -14,6 +14,7 @@ const slugify = require('url-slug');
 const estimator = require('mp3-duration-estimate');
 const fetch = require('isomorphic-fetch');
 const numeral = require('numeral');
+const dayjs = require('dayjs');
 
 const glob = util.promisify(globCb);
 const readFile = util.promisify(fs.readFile);
@@ -87,7 +88,7 @@ function addEpisodeToFeed(episode) {
     description: episode.description,
     url: episode.slugUrl,
     guid: episode.guid,
-    date: episode.date,
+    date: dayjs(episode.date).hour(6).minute(30).second(0).millisecond(0).toISOString(),
     enclosure: {
       url: episode.audioUrl,
       type: 'audio/mpeg',

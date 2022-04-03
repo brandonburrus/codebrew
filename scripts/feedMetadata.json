@@ -1,27 +1,27 @@
 {
   "title": "Code Brew",
-  "description": "TODO: Description",
+  "description": "Software Engineering, Coding Bootcamps, and all things coding!",
   "feed_url": "https://codebrew.fm/rss.xml",
   "site_url": "https://codebrew.fm",
   "image_url": "https://codebrew.fm/podcast-artwork.jpg",
   "docs": "https://codebrew.fm",
   "managingEditor": "Brandon Burrus",
   "webMaster": "Brandon Burrus",
-  "copyright": "2021 Brandon Burrus",
+  "copyright": "2022 Brandon Burrus",
   "language": "en",
-  "categories": ["Technology", "Web Development", "Software Engineering"],
+  "categories": ["Technology", "Web Development", "Software Engineering", "Coding Bootcamp"],
   "pubDate": "June 20, 2020 12:00:00 GMT",
   "ttl": "60",
   "custom_namespaces": {
     "itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd"
   },
   "custom_elements": [
-    { "itunes:subtitle": "TODO: Subtitle" },
+    { "itunes:subtitle": "Software Engineering, Coding Bootcamps, and all things coding!" },
     { "itunes:author": "Andrew Moses, Brandon Burrus, Dane Burns, Jake Kile, Joseph Jepson" },
     {
       "itunes:keywords": "html,html5,css,css3,js,javascript,webdevelopment,softwareengineering,codingbootcamp"
     },
-    { "itunes:summary": "TODO: iTunes Summary" },
+    { "itunes:summary": "Andrew, Brandon, Dane, Jake, and Joseph talk all things Coding Bootcamps and Software Engineering!" },
     { "itunes:explicit": "yes" },
     {
       "itunes:owner": [{ "itunes:name": "Brandon Burrus" }, { "itunes:email": "brandon@burrus.io" }]
