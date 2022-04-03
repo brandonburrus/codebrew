@@ -3,7 +3,7 @@
   "description": "Software Engineering, Coding Bootcamps, and all things coding!",
   "feed_url": "https://codebrew.fm/rss.xml",
   "site_url": "https://codebrew.fm",
-  "image_url": "https://codebrew.fm/podcast-artwork-lg.jpeg",
+  "image_url": "https://codebrew.fm/podcast-artwork-large.jpg",
   "docs": "https://codebrew.fm",
   "managingEditor": "Brandon Burrus",
   "webMaster": "Brandon Burrus",
@@ -29,7 +29,7 @@
     {
       "itunes:image": {
         "_attr": {
-          "href": "https://codebrew.fm/podcast-artwork-lg.jpeg"
+          "href": "https://codebrew.fm/podcast-artwork-large.jpg"
         }
       }
     },
