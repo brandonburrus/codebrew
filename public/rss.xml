@@ -4,12 +4,12 @@
         <description><![CDATA[Software Engineering, Coding Bootcamps, and all things coding!]]></description>
         <link>https://codebrew.fm</link>
         <image>
-            <url>https://codebrew.fm/podcast-artwork-lg.jpeg</url>
+            <url>https://codebrew.fm/podcast-artwork-large.jpg</url>
             <title>Code Brew</title>
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 03 Apr 2022 23:11:43 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 03 Apr 2022 23:39:53 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -31,7 +31,7 @@
             <itunes:name>Brandon Burrus</itunes:name>
             <itunes:email>brandon@burrus.io</itunes:email>
         </itunes:owner>
-        <itunes:image href="https://codebrew.fm/podcast-artwork-lg.jpeg"/>
+        <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
         <itunes:category text="Technology">
         </itunes:category>
         <itunes:category text="Business">
@@ -51,7 +51,7 @@
             <itunes:duration>1:14:48</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
-            <itunes:image href="https://codebrew.fm/podcast-artwork-lg.jpeg"/>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
         </item>
         <item>
             <title><![CDATA[Graduating from a Coding Bootcamp]]></title>
@@ -66,7 +66,7 @@
             <itunes:duration>0:57:14</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
-            <itunes:image href="https://codebrew.fm/podcast-artwork-lg.jpeg"/>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
         </item>
     </channel>
 </rss>
