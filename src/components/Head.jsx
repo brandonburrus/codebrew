@@ -5,6 +5,12 @@ export default function HeadComponent({ pageType }) {
   return (
     <Head>
       <title>Code Brew Podcast</title>
+      <link
+        type='application/rss+xml'
+        rel='alternate'
+        title='Code Brew'
+        href='https://codebrew.fm/rss.xml'
+      />
       <meta charset='utf-8' />
       <meta property='og:title' content='Code Brew Podcast' />
       <meta property='og:type' content='website' />

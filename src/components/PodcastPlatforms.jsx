@@ -1,9 +1,10 @@
 import React from 'react';
 import { FaSpotify as SpotifyIcon, FaPodcast as ApplePodcastsIcon } from 'react-icons/fa';
+import { BiRss as RSSIcon } from 'react-icons/bi';
 import {
-  SiGooglepodcasts as GooglePodcastsIcon,
+  // SiGooglepodcasts as GooglePodcastsIcon,
   SiStitcher as StitcherIcon,
-  SiTunein as TuneInIcon,
+  // SiTunein as TuneInIcon,
 } from 'react-icons/si';
 import ServiceIcon from './ServiceIcon';
 
@@ -11,30 +12,37 @@ export default function PodcastPlatforms() {
   return (
     <div className='bg-gray-100'>
       <div className='px-4 py-4 pb-12 mx-auto max-w-7xl sm:px-6 lg:px-8'>
-        <div className='mt-6 grid grid-cols-5 gap-8'>
+        <div className='mt-6 grid grid-cols-4 gap-8'>
           <div className='flex justify-center col-span-1'>
-            <a href='/'>
-              <ServiceIcon Icon={ApplePodcastsIcon} color='blue' href='/' />
+            <a href='https://podcasts.apple.com/us/podcast/code-brew/id1617547977'>
+              <ServiceIcon
+                Icon={ApplePodcastsIcon}
+                color='purple'
+                href='https://podcasts.apple.com/us/podcast/code-brew/id1617547977'
+              />
             </a>
           </div>
           <div className='flex justify-center col-span-1'>
-            <a href='/'>
-              <ServiceIcon Icon={SpotifyIcon} color='green' href='/' />
+            <a href='https://open.spotify.com/show/6A8DSXIi0zYT9sZKJHNRna'>
+              <ServiceIcon
+                Icon={SpotifyIcon}
+                color='green'
+                href='https://open.spotify.com/show/6A8DSXIi0zYT9sZKJHNRna'
+              />
             </a>
           </div>
           <div className='flex justify-center col-span-1'>
-            <a href='/'>
-              <ServiceIcon Icon={GooglePodcastsIcon} color='blue' href='/' />
+            <a href='https://www.stitcher.com/show/code-brew'>
+              <ServiceIcon
+                Icon={StitcherIcon}
+                color='blue'
+                href='https://www.stitcher.com/show/code-brew'
+              />
             </a>
           </div>
           <div className='flex justify-center col-span-1'>
-            <a href='/'>
-              <ServiceIcon Icon={StitcherIcon} color='yellow' href='/' />
-            </a>
-          </div>
-          <div className='col-span-1 flex justify-center'>
-            <a href='/'>
-              <ServiceIcon Icon={TuneInIcon} color='blue' href='/' />
+            <a href='/rss.xml'>
+              <ServiceIcon Icon={RSSIcon} color='yellow' href='/rss.xml' />
             </a>
           </div>
         </div>
