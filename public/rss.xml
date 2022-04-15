@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 03 Apr 2022 23:39:53 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 15 Apr 2022 18:13:25 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -64,6 +64,21 @@
             <itunes:title>Graduating from a Coding Bootcamp</itunes:title>
             <itunes:subtitle>What does it take to graduate a Coding Bootcamp? This week we talk more about this, sharing practical tips and tricks to help get you through the bootcamp!</itunes:subtitle>
             <itunes:duration>0:57:14</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Internals of a Computer and Rabbit Trails]]></title>
+            <description><![CDATA[This week the gang talks about the internals of a computers hardware and chasing rabbit trails]]></description>
+            <link>internals-of-a-computer-and-rabbit-trails</link>
+            <guid isPermaLink="false">internals-of-a-computer-and-rabbit-trails-3</guid>
+            <pubDate>Fri, 15 Apr 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0004-computer-hardware-and-rabbit-trails.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>3</itunes:episode>
+            <itunes:title>Internals of a Computer and Rabbit Trails</itunes:title>
+            <itunes:subtitle>This week the gang talks about the internals of a computers hardware and chasing rabbit trails</itunes:subtitle>
+            <itunes:duration>1:19:05</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
