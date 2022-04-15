@@ -1,0 +1,1 @@
+export const GOOGLE_TRACKING_ID = 'G-5F4Q4NCQ0Q';
