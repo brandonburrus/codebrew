@@ -22,5 +22,17 @@
     "markup": {
       "__html": "<p>If you&#39;ve decided to go to a Coding Bootcamp, it can feel overwhelming at first going through the\nextremely fast-paced environment! Andrew, Brandon, Dane, and Joseph talk about just that in this\nepisode, sharing their own experience and giving practical advice for things you can do to help get\nyou through the bootcamp!</p>\n<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "internals-of-a-computer-and-rabbit-trails": {
+    "title": "Internals of a Computer and Rabbit Trails",
+    "description": "This week the gang talks about the internals of a computers hardware and chasing rabbit trails",
+    "episode": 3,
+    "audioUrl": "https://episodes.codebrew.fm/0004-computer-hardware-and-rabbit-trails.mp3",
+    "date": "April 15, 2022",
+    "guid": "internals-of-a-computer-and-rabbit-trails-3",
+    "duration": 4745,
+    "markup": {
+      "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }
