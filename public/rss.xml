@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 15 Apr 2022 18:13:25 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 24 Apr 2022 20:49:35 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -79,6 +79,21 @@
             <itunes:title>Internals of a Computer and Rabbit Trails</itunes:title>
             <itunes:subtitle>This week the gang talks about the internals of a computers hardware and chasing rabbit trails</itunes:subtitle>
             <itunes:duration>1:19:05</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Advice for Junior Developers]]></title>
+            <description><![CDATA[If you're a new developer, this episode is for you! This week we talk about some practical tips and general advice for a budding new developer!]]></description>
+            <link>advice-for-junior-developers</link>
+            <guid isPermaLink="false">advice-for-junior-developers-4</guid>
+            <pubDate>Fri, 22 Apr 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0005-advice-for-new-developers.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>4</itunes:episode>
+            <itunes:title>Advice for Junior Developers</itunes:title>
+            <itunes:subtitle>If you&apos;re a new developer, this episode is for you! This week we talk about some practical tips and general advice for a budding new developer!</itunes:subtitle>
+            <itunes:duration>1:11:20</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>

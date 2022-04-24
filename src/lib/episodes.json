@@ -34,5 +34,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "advice-for-junior-developers": {
+    "title": "Advice for Junior Developers",
+    "description": "If you're a new developer, this episode is for you! This week we talk about some practical tips and general advice for a budding new developer!",
+    "episode": 4,
+    "audioUrl": "https://episodes.codebrew.fm/0005-advice-for-new-developers.mp3",
+    "date": "April 22, 2022",
+    "guid": "advice-for-junior-developers-4",
+    "duration": 4280,
+    "markup": {
+      "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }
