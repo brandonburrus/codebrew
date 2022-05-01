@@ -46,5 +46,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "soft-skills": {
+    "title": "Soft Skills",
+    "description": "As developers, we sometimes forget about the importance of Soft Skills and the importance of not just landing the technical interview, but the behavioral one as well.",
+    "episode": 5,
+    "audioUrl": "https://episodes.codebrew.fm/0006-soft-skills.mp3",
+    "date": "April 29, 2022",
+    "guid": "soft-skills-5",
+    "duration": 4718,
+    "markup": {
+      "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }
