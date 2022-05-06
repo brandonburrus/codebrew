@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 01 May 2022 06:04:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 06 May 2022 15:13:28 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -109,6 +109,21 @@
             <itunes:title>Soft Skills</itunes:title>
             <itunes:subtitle>As developers, we sometimes forget about the importance of Soft Skills and the importance of not just landing the technical interview, but the behavioral one as well.</itunes:subtitle>
             <itunes:duration>1:18:38</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Resumes for Developers]]></title>
+            <description><![CDATA[A key step to getting a job in the tech industry is writing a resume! This week the cast talks about practical tips and tricks when it comes to writing your resume.]]></description>
+            <link>resumes-for-developers</link>
+            <guid isPermaLink="false">resumes-for-developers-6</guid>
+            <pubDate>Fri, 06 May 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0007-crafting-a-resume.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>6</itunes:episode>
+            <itunes:title>Resumes for Developers</itunes:title>
+            <itunes:subtitle>A key step to getting a job in the tech industry is writing a resume! This week the cast talks about practical tips and tricks when it comes to writing your resume.</itunes:subtitle>
+            <itunes:duration>1:13:22</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>

@@ -58,5 +58,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "resumes-for-developers": {
+    "title": "Resumes for Developers",
+    "description": "A key step to getting a job in the tech industry is writing a resume! This week the cast talks about practical tips and tricks when it comes to writing your resume.",
+    "episode": 6,
+    "audioUrl": "https://episodes.codebrew.fm/0007-crafting-a-resume.mp3",
+    "date": "May 6, 2022",
+    "guid": "resumes-for-developers-6",
+    "duration": 4402,
+    "markup": {
+      "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }
