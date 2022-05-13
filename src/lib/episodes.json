@@ -70,5 +70,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "why-is-react-so-popular": {
+    "title": "Why is React so popular?",
+    "description": "React is a front-end library for building user interfaces. But why is it so popular? This week we talk more about this and more!",
+    "episode": 7,
+    "audioUrl": "https://episodes.codebrew.fm/0008-why-is-react-so-popular.mp3",
+    "date": "May 13, 2022",
+    "guid": "why-is-react-so-popular-7",
+    "duration": 4298,
+    "markup": {
+      "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }

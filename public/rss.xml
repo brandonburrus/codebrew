@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 06 May 2022 15:13:28 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 13 May 2022 16:42:33 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -124,6 +124,21 @@
             <itunes:title>Resumes for Developers</itunes:title>
             <itunes:subtitle>A key step to getting a job in the tech industry is writing a resume! This week the cast talks about practical tips and tricks when it comes to writing your resume.</itunes:subtitle>
             <itunes:duration>1:13:22</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why is React so popular?]]></title>
+            <description><![CDATA[React is a front-end library for building user interfaces. But why is it so popular? This week we talk more about this and more!]]></description>
+            <link>why-is-react-so-popular</link>
+            <guid isPermaLink="false">why-is-react-so-popular-7</guid>
+            <pubDate>Fri, 13 May 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0008-why-is-react-so-popular.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>7</itunes:episode>
+            <itunes:title>Why is React so popular?</itunes:title>
+            <itunes:subtitle>React is a front-end library for building user interfaces. But why is it so popular? This week we talk more about this and more!</itunes:subtitle>
+            <itunes:duration>1:11:38</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
