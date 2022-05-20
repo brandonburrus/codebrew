@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 May 2022 16:42:33 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 20 May 2022 17:46:08 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -139,6 +139,21 @@
             <itunes:title>Why is React so popular?</itunes:title>
             <itunes:subtitle>React is a front-end library for building user interfaces. But why is it so popular? This week we talk more about this and more!</itunes:subtitle>
             <itunes:duration>1:11:38</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Developer Opinions]]></title>
+            <description><![CDATA[Developers have a lot of opinions, and this week the cast discusses some of the more polarizing opinions out there]]></description>
+            <link>developer-opinions</link>
+            <guid isPermaLink="false">developer-opinions-8</guid>
+            <pubDate>Fri, 20 May 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0009-dev-opinions.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>8</itunes:episode>
+            <itunes:title>Developer Opinions</itunes:title>
+            <itunes:subtitle>Developers have a lot of opinions, and this week the cast discusses some of the more polarizing opinions out there</itunes:subtitle>
+            <itunes:duration>1:28:39</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>

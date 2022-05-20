@@ -82,5 +82,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "developer-opinions": {
+    "title": "Developer Opinions",
+    "description": "Developers have a lot of opinions, and this week the cast discusses some of the more polarizing opinions out there",
+    "episode": 8,
+    "audioUrl": "https://episodes.codebrew.fm/0009-dev-opinions.mp3",
+    "date": "May 20, 2022",
+    "guid": "developer-opinions-8",
+    "duration": 5319,
+    "markup": {
+      "__html": "<p>Article discussed in the episode: <a href=\"https://chriskiehl.com/article/thoughts-after-6-years\">https://chriskiehl.com/article/thoughts-after-6-years</a></p>\n<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }
