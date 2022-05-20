@@ -12,7 +12,7 @@ export default function LatestEpisodes() {
         <h2 className='text-3xl font-bold text-indigo-500'>Latest Episodes</h2>
         <div className='pt-10 grid gap-16 lg:grid-cols-2 lg:gap-x-5 lg:gap-y-12'>
           {EPISODES.reverse()
-            .slice(0, 5)
+            .slice(0, 4)
             .filter(([, episode]) => new Date(episode.date).getTime() < NOW)
             .map(([slug, episode]) => {
               const timestamp = new Date(episode.date);
