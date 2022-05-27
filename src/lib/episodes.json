@@ -94,5 +94,17 @@
     "markup": {
       "__html": "<p>Article discussed in the episode: <a href=\"https://chriskiehl.com/article/thoughts-after-6-years\">https://chriskiehl.com/article/thoughts-after-6-years</a></p>\n<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "type-script": {
+    "title": "TypeScript",
+    "description": "TypeScript has emerged as a key technology that more and more companies are looking for these days. This week the cast talks about what it is and why it's important",
+    "episode": 9,
+    "audioUrl": "https://episodes.codebrew.fm/0010-typescript.mp3",
+    "date": "May 27, 2022",
+    "guid": "type-script-9",
+    "duration": 4795,
+    "markup": {
+      "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }

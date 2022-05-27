@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 20 May 2022 17:46:08 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 27 May 2022 17:24:13 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -154,6 +154,21 @@
             <itunes:title>Developer Opinions</itunes:title>
             <itunes:subtitle>Developers have a lot of opinions, and this week the cast discusses some of the more polarizing opinions out there</itunes:subtitle>
             <itunes:duration>1:28:39</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[TypeScript]]></title>
+            <description><![CDATA[TypeScript has emerged as a key technology that more and more companies are looking for these days. This week the cast talks about what it is and why it's important]]></description>
+            <link>type-script</link>
+            <guid isPermaLink="false">type-script-9</guid>
+            <pubDate>Fri, 27 May 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0010-typescript.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>9</itunes:episode>
+            <itunes:title>TypeScript</itunes:title>
+            <itunes:subtitle>TypeScript has emerged as a key technology that more and more companies are looking for these days. This week the cast talks about what it is and why it&apos;s important</itunes:subtitle>
+            <itunes:duration>1:19:55</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
