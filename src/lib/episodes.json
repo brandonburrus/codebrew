@@ -106,5 +106,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "imposter-syndrome": {
+    "title": "Imposter Syndrome",
+    "description": "The nature of our job as developers tends to lead to having to deal with immense imposter syndrome. This week the cast talks about this, and some practical tips that help in dealing with it!",
+    "episode": 10,
+    "audioUrl": "https://episodes.codebrew.fm/0011-imposter-syndrome.mp3",
+    "date": "June 3, 2022",
+    "guid": "imposter-syndrome-10",
+    "duration": 3208,
+    "markup": {
+      "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }

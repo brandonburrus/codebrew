@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 27 May 2022 17:24:13 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 03 Jun 2022 15:50:50 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -169,6 +169,21 @@
             <itunes:title>TypeScript</itunes:title>
             <itunes:subtitle>TypeScript has emerged as a key technology that more and more companies are looking for these days. This week the cast talks about what it is and why it&apos;s important</itunes:subtitle>
             <itunes:duration>1:19:55</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Imposter Syndrome]]></title>
+            <description><![CDATA[The nature of our job as developers tends to lead to having to deal with immense imposter syndrome. This week the cast talks about this, and some practical tips that help in dealing with it!]]></description>
+            <link>imposter-syndrome</link>
+            <guid isPermaLink="false">imposter-syndrome-10</guid>
+            <pubDate>Fri, 03 Jun 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0011-imposter-syndrome.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>10</itunes:episode>
+            <itunes:title>Imposter Syndrome</itunes:title>
+            <itunes:subtitle>The nature of our job as developers tends to lead to having to deal with immense imposter syndrome. This week the cast talks about this, and some practical tips that help in dealing with it!</itunes:subtitle>
+            <itunes:duration>0:53:28</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
