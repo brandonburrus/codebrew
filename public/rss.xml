@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 03 Jun 2022 15:50:50 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 10 Jun 2022 18:32:13 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -184,6 +184,21 @@
             <itunes:title>Imposter Syndrome</itunes:title>
             <itunes:subtitle>The nature of our job as developers tends to lead to having to deal with immense imposter syndrome. This week the cast talks about this, and some practical tips that help in dealing with it!</itunes:subtitle>
             <itunes:duration>0:53:28</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Cloud]]></title>
+            <description><![CDATA[What is "the cloud"? Why do so many companies websites go down when AWS does, and how does Netlify work? All this and more on this weeks episode!]]></description>
+            <link>the-cloud</link>
+            <guid isPermaLink="false">the-cloud-11</guid>
+            <pubDate>Fri, 10 Jun 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0012-cloud.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>11</itunes:episode>
+            <itunes:title>The Cloud</itunes:title>
+            <itunes:subtitle>What is &quot;the cloud&quot;? Why do so many companies websites go down when AWS does, and how does Netlify work? All this and more on this weeks episode!</itunes:subtitle>
+            <itunes:duration>1:22:10</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>

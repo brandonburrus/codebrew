@@ -118,5 +118,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "the-cloud": {
+    "title": "The Cloud",
+    "description": "What is \"the cloud\"? Why do so many companies websites go down when AWS does, and how does Netlify work? All this and more on this weeks episode!",
+    "episode": 11,
+    "audioUrl": "https://episodes.codebrew.fm/0012-cloud.mp3",
+    "date": "June 10, 2022",
+    "guid": "the-cloud-11",
+    "duration": 4930,
+    "markup": {
+      "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }
