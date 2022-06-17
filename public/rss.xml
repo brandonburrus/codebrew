@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 10 Jun 2022 18:32:13 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 17 Jun 2022 19:19:29 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -199,6 +199,21 @@
             <itunes:title>The Cloud</itunes:title>
             <itunes:subtitle>What is &quot;the cloud&quot;? Why do so many companies websites go down when AWS does, and how does Netlify work? All this and more on this weeks episode!</itunes:subtitle>
             <itunes:duration>1:22:10</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Databases]]></title>
+            <description><![CDATA[What exactly is a "database"? And why are there so many different kinds of them, which one should I use? All this and more on this weeks episode!]]></description>
+            <link>databases</link>
+            <guid isPermaLink="false">databases-12</guid>
+            <pubDate>Fri, 17 Jun 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0013-databases.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>12</itunes:episode>
+            <itunes:title>Databases</itunes:title>
+            <itunes:subtitle>What exactly is a &quot;database&quot;? And why are there so many different kinds of them, which one should I use? All this and more on this weeks episode!</itunes:subtitle>
+            <itunes:duration>1:12:20</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>

@@ -130,5 +130,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "databases": {
+    "title": "Databases",
+    "description": "What exactly is a \"database\"? And why are there so many different kinds of them, which one should I use? All this and more on this weeks episode!",
+    "episode": 12,
+    "audioUrl": "https://episodes.codebrew.fm/0013-databases.mp3",
+    "date": "June 17, 2022",
+    "guid": "databases-12",
+    "duration": 4340,
+    "markup": {
+      "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }
