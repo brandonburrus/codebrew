@@ -142,5 +142,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "building-features": {
+    "title": "Building Features",
+    "description": "What is the process of building a feature? Or even, a whole product? What things do we as developers need to think about? All this and more on this weeks episode!",
+    "episode": 13,
+    "audioUrl": "https://episodes.codebrew.fm/0014-building-features.mp3",
+    "date": "June 24, 2022",
+    "guid": "building-features-13",
+    "duration": 3896,
+    "markup": {
+      "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }
