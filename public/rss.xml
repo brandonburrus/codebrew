@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 17 Jun 2022 19:19:29 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 24 Jun 2022 22:54:49 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -214,6 +214,21 @@
             <itunes:title>Databases</itunes:title>
             <itunes:subtitle>What exactly is a &quot;database&quot;? And why are there so many different kinds of them, which one should I use? All this and more on this weeks episode!</itunes:subtitle>
             <itunes:duration>1:12:20</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Building Features]]></title>
+            <description><![CDATA[What is the process of building a feature? Or even, a whole product? What things do we as developers need to think about? All this and more on this weeks episode!]]></description>
+            <link>building-features</link>
+            <guid isPermaLink="false">building-features-13</guid>
+            <pubDate>Fri, 24 Jun 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0014-building-features.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>13</itunes:episode>
+            <itunes:title>Building Features</itunes:title>
+            <itunes:subtitle>What is the process of building a feature? Or even, a whole product? What things do we as developers need to think about? All this and more on this weeks episode!</itunes:subtitle>
+            <itunes:duration>1:04:56</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
