@@ -154,5 +154,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Jake Kile</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "stack-overflow-survey-2022": {
+    "title": "Stack Overflow Survey 2022",
+    "description": "The results for the annual Stack Overflow developer survey are in! This week the cast talks about this and more, giving some hot takes on some interesting trends we see from this years survey!",
+    "episode": 14,
+    "audioUrl": "https://episodes.codebrew.fm/0015-stack-overflow-survey-2022.mp3",
+    "date": "July 8, 2022",
+    "guid": "stack-overflow-survey-2022-14",
+    "duration": 4848,
+    "markup": {
+      "__html": "<p>Read the survey results for yourself <a href=\"https://survey.stackoverflow.co/2022/\">here from Stack Overflow</a>!</p>\n<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }
