@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 08 Jul 2022 23:13:03 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 31 Jul 2022 00:14:32 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -244,6 +244,21 @@
             <itunes:title>Stack Overflow Survey 2022</itunes:title>
             <itunes:subtitle>The results for the annual Stack Overflow developer survey are in! This week the cast talks about this and more, giving some hot takes on some interesting trends we see from this years survey!</itunes:subtitle>
             <itunes:duration>1:20:48</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[JavaScript Interview Questions]]></title>
+            <description><![CDATA[This week the cast does their best to answer common JavaScript interview questions!]]></description>
+            <link>java-script-interview-questions</link>
+            <guid isPermaLink="false">java-script-interview-questions-15</guid>
+            <pubDate>Fri, 29 Jul 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0016-js-interview-questions.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>15</itunes:episode>
+            <itunes:title>JavaScript Interview Questions</itunes:title>
+            <itunes:subtitle>This week the cast does their best to answer common JavaScript interview questions!</itunes:subtitle>
+            <itunes:duration>1:24:11</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
