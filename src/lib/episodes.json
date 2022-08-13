@@ -178,5 +178,17 @@
     "markup": {
       "__html": "<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Andrew Moses</li>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n</ul>\n"
     }
+  },
+  "we-tried-p5-js": {
+    "title": "We tried P5.js",
+    "description": "In this episode, the cast talks about trying to build something using the P5.js library!",
+    "episode": 16,
+    "audioUrl": "https://episodes.codebrew.fm/0017-we-tried-p5.mp3",
+    "date": "August 12, 2022",
+    "guid": "we-tried-p5-js-16",
+    "duration": 3144,
+    "markup": {
+      "__html": "<p>Check out our code for these projects on Github here: <a href=\"https://github.com/Coding-Buddies/p5js-projects\">https://github.com/Coding-Buddies/p5js-projects</a></p>\n<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
+    }
   }
 }
