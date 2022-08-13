@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 31 Jul 2022 00:14:32 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 13 Aug 2022 22:58:34 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -259,6 +259,21 @@
             <itunes:title>JavaScript Interview Questions</itunes:title>
             <itunes:subtitle>This week the cast does their best to answer common JavaScript interview questions!</itunes:subtitle>
             <itunes:duration>1:24:11</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[We tried P5.js]]></title>
+            <description><![CDATA[In this episode, the cast talks about trying to build something using the P5.js library!]]></description>
+            <link>we-tried-p5-js</link>
+            <guid isPermaLink="false">we-tried-p5-js-16</guid>
+            <pubDate>Fri, 12 Aug 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0017-we-tried-p5.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>16</itunes:episode>
+            <itunes:title>We tried P5.js</itunes:title>
+            <itunes:subtitle>In this episode, the cast talks about trying to build something using the P5.js library!</itunes:subtitle>
+            <itunes:duration>0:52:24</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
