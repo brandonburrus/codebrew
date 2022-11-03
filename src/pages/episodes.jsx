@@ -13,6 +13,8 @@ function AllEpisodesPage() {
     <div className='min-h-screen py-8 bg-gray-900'>
       <div className='max-w-4xl mx-auto'>
         <div className='px-4 grid grid-cols-1 gap-4'>
+          <h1 className='text-3xl font-bold text-indigo-500'>Latest Episodes</h1>
+
           {EPISODES.filter(([, episode]) => new Date(episode.date).getTime() < NOW).map(
             ([slug, episode]) => (
               <div
@@ -31,9 +33,9 @@ function AllEpisodesPage() {
                 <div className='flex flex-col h-full px-1 sm:ml-3'>
                   <div className='flex-grow'>
                     <a href={`/episodes/${slug}`} className='focus:outline-none grow'>
-                      <p className='font-medium text-indigo-600 text-md sm:text-lg'>
+                      <h2 className='font-medium text-indigo-600 text-md sm:text-lg'>
                         {episode.title}
-                      </p>
+                      </h2>
                       <p className='text-base text-gray-600 truncate pb-2 whitespace-normal'>
                         {episode.description}
                       </p>
