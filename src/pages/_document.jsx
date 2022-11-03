@@ -4,7 +4,7 @@ import { GOOGLE_TRACKING_ID } from '../constants';
 
 export default function Document() {
   return (
-    <Html>
+    <Html lang='en'>
       <Head>
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TRACKING_ID}`} />
         <script
