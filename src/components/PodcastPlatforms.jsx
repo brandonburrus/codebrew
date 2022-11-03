@@ -14,7 +14,10 @@ export default function PodcastPlatforms() {
       <div className='px-4 py-4 pb-12 mx-auto max-w-7xl sm:px-6 lg:px-8'>
         <div className='mt-6 grid grid-cols-6 gap-8'>
           <div className='flex justify-center col-span-1'>
-            <a href='https://podcasts.apple.com/us/podcast/code-brew/id1617547977'>
+            <a
+              aria-label='Apple Podcasts'
+              href='https://podcasts.apple.com/us/podcast/code-brew/id1617547977'
+            >
               <ServiceIcon
                 Icon={ApplePodcastsIcon}
                 color='purple'
@@ -23,7 +26,7 @@ export default function PodcastPlatforms() {
             </a>
           </div>
           <div className='flex justify-center col-span-1'>
-            <a href='https://open.spotify.com/show/6A8DSXIi0zYT9sZKJHNRna'>
+            <a aria-label='Spotify' href='https://open.spotify.com/show/6A8DSXIi0zYT9sZKJHNRna'>
               <ServiceIcon
                 Icon={SpotifyIcon}
                 color='green'
@@ -32,7 +35,10 @@ export default function PodcastPlatforms() {
             </a>
           </div>
           <div className='flex justify-center col-span-1'>
-            <a href='https://podcasts.google.com/feed/aHR0cHM6Ly9jb2RlYnJldy5mbS9yc3MueG1s'>
+            <a
+              aria-label='Google Podcasts'
+              href='https://podcasts.google.com/feed/aHR0cHM6Ly9jb2RlYnJldy5mbS9yc3MueG1s'
+            >
               <ServiceIcon
                 Icon={GooglePodcastsIcon}
                 color='yellow'
@@ -41,7 +47,7 @@ export default function PodcastPlatforms() {
             </a>
           </div>
           <div className='flex justify-center col-span-1'>
-            <a href='https://www.stitcher.com/show/code-brew'>
+            <a aria-label='Stitcher' href='https://www.stitcher.com/show/code-brew'>
               <ServiceIcon
                 Icon={StitcherIcon}
                 color='blue'
@@ -50,7 +56,10 @@ export default function PodcastPlatforms() {
             </a>
           </div>
           <div className='flex justify-center'>
-            <a href='https://tunein.com/podcasts/Technology-Podcasts/Code-Brew-p1658087'>
+            <a
+              aria-label='TuneIn'
+              href='https://tunein.com/podcasts/Technology-Podcasts/Code-Brew-p1658087'
+            >
               <ServiceIcon
                 Icon={TuneInIcon}
                 color='cyan'
@@ -59,7 +68,7 @@ export default function PodcastPlatforms() {
             </a>
           </div>
           <div className='flex justify-center col-span-1'>
-            <a href='/rss.xml'>
+            <a aria-label='RSS' href='/rss.xml'>
               <ServiceIcon Icon={RSSIcon} color='yellow' href='/rss.xml' />
             </a>
           </div>

@@ -18,10 +18,10 @@ export default function Hero() {
             <h1 className='text-center text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl'>
               <span className='text-white'>The Code Brew Podcast</span>
             </h1>
-            <p className='mt-6 max-w-lg mx-auto text-center text-md md:text-lg lg:text-2xl text-gray-50 sm:max-w-3xl px-2'>
+            <h2 className='mt-6 max-w-lg mx-auto text-center text-md md:text-lg lg:text-2xl text-gray-50 sm:max-w-3xl px-2'>
               Join Andrew, Brandon, Dane, Jake, and Joseph each week as they talk about all things
               tech and software development
-            </p>
+            </h2>
           </div>
         </div>
       </div>
