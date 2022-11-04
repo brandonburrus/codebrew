@@ -8,7 +8,7 @@ export default function withLayout(Component, pageType) {
   return props => {
     return (
       <main className='flex flex-col min-h-screen'>
-        <HeadComponent />
+        <HeadComponent pageType={pageType} />
         <Navbar pageType={pageType} />
         <div>
           <Component {...props} />

@@ -6,7 +6,7 @@ export default function HeadComponent({ pageType }) {
   const path = useRouter().pathname;
   return (
     <Head>
-      <title>Code Brew Podcast</title>
+      <title>Code Brew Podcast{pageType ? ` - ${pageType}` : ''}</title>
       <link
         type='application/rss+xml'
         rel='alternate'
