@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.codebrew.fm/
+
+# Sitemaps
+Sitemap: https://www.codebrew.fm/sitemap.xml
