@@ -2,8 +2,20 @@ import React from 'react';
 import Head from 'next/head';
 import { useRouter } from 'next/router';
 
+// slug not available to router when building canonical, SSR workaround
+const getFormattedPath = (pathname, query) => {
+  if (pathname.includes('[slugUrl]') && query.slugUrl) {
+    return pathname.split('[slugUrl]').join('').concat(query.slugUrl);
+  }
+  return pathname;
+};
+
 export default function HeadComponent({ pageType }) {
-  const path = useRouter().pathname;
+  const router = useRouter();
+  const { pathname = '/', query = '' } = router;
+
+  const formattedPath = getFormattedPath(pathname, query);
+
   return (
     <Head>
       <title>Code Brew Podcast{pageType ? ` - ${pageType}` : ''}</title>
@@ -18,7 +30,7 @@ export default function HeadComponent({ pageType }) {
         content='Code Brew is a coding podcast for beginners and seasoned developers alike, where we discuss coding concepts, technologies, and software development.'
       />
       <link rel='shortcut icon' href='/icon.png' />
-      <link rel='canonical' href={`https://www.codebrew.fm${path}`} />
+      <link rel='canonical' href={`https://www.codebrew.fm${formattedPath}`} />
       <meta charset='utf-8' />
       <meta property='og:title' content='Code Brew Podcast' />
       <meta
@@ -26,7 +38,7 @@ export default function HeadComponent({ pageType }) {
         content='Code Brew is a coding podcast for beginners and seasoned developers alike, where we discuss coding concepts, technologies, and software development.'
       />
       <meta property='og:type' content='website' />
-      <meta property='og:url' content={`https://www.codebrew.fm${path}`} />
+      <meta property='og:url' content={`https://www.codebrew.fm${formattedPath}`} />
       <meta
         property='og:image'
         content='https://images.unsplash.com/photo-1508739826987-b79cd8b7da12'
