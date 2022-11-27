@@ -190,5 +190,65 @@
     "markup": {
       "__html": "<p>Check out our code for these projects on Github here: <a href=\"https://github.com/Coding-Buddies/p5js-projects\">https://github.com/Coding-Buddies/p5js-projects</a></p>\n<h2 id=\"cast\">Cast</h2>\n<ul>\n<li>Brandon Burrus</li>\n<li>Dane Burns</li>\n<li>Joseph Jepson</li>\n</ul>\n"
     }
+  },
+  "fork-marry-kill": {
+    "title": "Fork, Marry, Kill",
+    "description": "This week the cast gives their takes on some of the common comparisons developers make in tech",
+    "episode": 17,
+    "audioUrl": "https://episodes.codebrew.fm/0018-fork-marry-kill.mp3",
+    "date": "August 17, 2022",
+    "guid": "fork-marry-kill-17",
+    "duration": 4592,
+    "markup": {
+      "__html": ""
+    }
+  },
+  "our-perfect-programming-language": {
+    "title": "Our Perfect Programming Language",
+    "description": "On this episode the cast talks about features of their favorite programming languages",
+    "episode": 18,
+    "audioUrl": "https://episodes.codebrew.fm/0019-perfect-programming-language.mp3",
+    "date": "August 31, 2022",
+    "guid": "our-perfect-programming-language-18",
+    "duration": 5146,
+    "markup": {
+      "__html": ""
+    }
+  },
+  "tech-predictions": {
+    "title": "Tech Predictions",
+    "description": "During this week's chat, the cast talks about what predictions they have for the coming years in the tech industry",
+    "episode": 19,
+    "audioUrl": "https://episodes.codebrew.fm/0020-tech-predictions.mp3",
+    "date": "September 14, 2022",
+    "guid": "tech-predictions-19",
+    "duration": 3999,
+    "markup": {
+      "__html": ""
+    }
+  },
+  "what-tools-do-we-use": {
+    "title": "What Tools Do We Use?",
+    "description": "This week the casts talks about their favorite tools for programming and productivity alike!",
+    "episode": 20,
+    "audioUrl": "https://episodes.codebrew.fm/0021-tools-we-use.mp3",
+    "date": "September 14, 2022",
+    "guid": "what-tools-do-we-use-20",
+    "duration": 3775,
+    "markup": {
+      "__html": ""
+    }
+  },
+  "underrated-developer-skills": {
+    "title": "Underrated Developer Skills",
+    "description": "On this weeks episode the cast have a chat about what skills are useful that aren't always talked about",
+    "episode": 21,
+    "audioUrl": "https://episodes.codebrew.fm/0022-underrated-dev-skills.mp3",
+    "date": "October 12, 2022",
+    "guid": "underrated-developer-skills-21",
+    "duration": 4039,
+    "markup": {
+      "__html": ""
+    }
   }
 }

@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 13 Aug 2022 22:58:34 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Nov 2022 23:02:14 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -274,6 +274,81 @@
             <itunes:title>We tried P5.js</itunes:title>
             <itunes:subtitle>In this episode, the cast talks about trying to build something using the P5.js library!</itunes:subtitle>
             <itunes:duration>0:52:24</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Fork, Marry, Kill]]></title>
+            <description><![CDATA[This week the cast gives their takes on some of the common comparisons developers make in tech]]></description>
+            <link>fork-marry-kill</link>
+            <guid isPermaLink="false">fork-marry-kill-17</guid>
+            <pubDate>Wed, 17 Aug 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0018-fork-marry-kill.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>17</itunes:episode>
+            <itunes:title>Fork, Marry, Kill</itunes:title>
+            <itunes:subtitle>This week the cast gives their takes on some of the common comparisons developers make in tech</itunes:subtitle>
+            <itunes:duration>1:16:32</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Our Perfect Programming Language]]></title>
+            <description><![CDATA[On this episode the cast talks about features of their favorite programming languages]]></description>
+            <link>our-perfect-programming-language</link>
+            <guid isPermaLink="false">our-perfect-programming-language-18</guid>
+            <pubDate>Wed, 31 Aug 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0019-perfect-programming-language.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>18</itunes:episode>
+            <itunes:title>Our Perfect Programming Language</itunes:title>
+            <itunes:subtitle>On this episode the cast talks about features of their favorite programming languages</itunes:subtitle>
+            <itunes:duration>1:25:46</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Predictions]]></title>
+            <description><![CDATA[During this week's chat, the cast talks about what predictions they have for the coming years in the tech industry]]></description>
+            <link>tech-predictions</link>
+            <guid isPermaLink="false">tech-predictions-19</guid>
+            <pubDate>Wed, 14 Sep 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0020-tech-predictions.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>19</itunes:episode>
+            <itunes:title>Tech Predictions</itunes:title>
+            <itunes:subtitle>During this week&apos;s chat, the cast talks about what predictions they have for the coming years in the tech industry</itunes:subtitle>
+            <itunes:duration>1:06:39</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[What Tools Do We Use?]]></title>
+            <description><![CDATA[This week the casts talks about their favorite tools for programming and productivity alike!]]></description>
+            <link>what-tools-do-we-use</link>
+            <guid isPermaLink="false">what-tools-do-we-use-20</guid>
+            <pubDate>Wed, 14 Sep 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0021-tools-we-use.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>20</itunes:episode>
+            <itunes:title>What Tools Do We Use?</itunes:title>
+            <itunes:subtitle>This week the casts talks about their favorite tools for programming and productivity alike!</itunes:subtitle>
+            <itunes:duration>1:02:55</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Underrated Developer Skills]]></title>
+            <description><![CDATA[On this weeks episode the cast have a chat about what skills are useful that aren't always talked about]]></description>
+            <link>underrated-developer-skills</link>
+            <guid isPermaLink="false">underrated-developer-skills-21</guid>
+            <pubDate>Wed, 12 Oct 2022 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0022-underrated-dev-skills.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>21</itunes:episode>
+            <itunes:title>Underrated Developer Skills</itunes:title>
+            <itunes:subtitle>On this weeks episode the cast have a chat about what skills are useful that aren&apos;t always talked about</itunes:subtitle>
+            <itunes:duration>1:07:19</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
