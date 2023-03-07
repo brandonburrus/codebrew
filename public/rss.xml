@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Nov 2022 23:02:14 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 07 Mar 2023 20:56:35 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -349,6 +349,36 @@
             <itunes:title>Underrated Developer Skills</itunes:title>
             <itunes:subtitle>On this weeks episode the cast have a chat about what skills are useful that aren&apos;t always talked about</itunes:subtitle>
             <itunes:duration>1:07:19</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[New Years Goals for 2023]]></title>
+            <description><![CDATA[This week the cast talks about what they want to accomplish this year and what their goals are!]]></description>
+            <link>new-years-goals-for-2023</link>
+            <guid isPermaLink="false">new-years-goals-for-2023-22</guid>
+            <pubDate>Fri, 06 Jan 2023 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0023-new-years-goals.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>22</itunes:episode>
+            <itunes:title>New Years Goals for 2023</itunes:title>
+            <itunes:subtitle>This week the cast talks about what they want to accomplish this year and what their goals are!</itunes:subtitle>
+            <itunes:duration>0:57:07</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Is Nothing Something?]]></title>
+            <description><![CDATA[This week the cast explores the deep question "is nothing something?"]]></description>
+            <link>is-nothing-something</link>
+            <guid isPermaLink="false">is-nothing-something-23</guid>
+            <pubDate>Fri, 03 Feb 2023 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0024-is-nothing-something.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>23</itunes:episode>
+            <itunes:title>Is Nothing Something?</itunes:title>
+            <itunes:subtitle>This week the cast explores the deep question &quot;is nothing something?&quot;</itunes:subtitle>
+            <itunes:duration>1:22:00</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
