@@ -27,7 +27,7 @@ const people = [
   },
   {
     name: 'Brandon Burrus',
-    role: 'Software Engineer',
+    role: 'Senior DevOps Engineer',
     imageUrl: '/assets/img/brandon.jpg',
     imageAlt: 'Brandon Burrus',
     bio: "Hello! I'm a developer specializing in Cloud DevOps who's passionate about creating user experiences, building products, and solving real-world problems!",
@@ -125,8 +125,8 @@ function AboutPage() {
                       <p className='text-lg text-indigo-600'>{activePerson?.role}</p>
                     </Dialog.Title>
                     <div className='mt-2'>
-                      {activePerson?.longBio?.map((bio, idx) => (
-                        <p key={String(idx)} className='mb-4 text-sm text-gray-500'>
+                      {activePerson?.longBio?.map(bio => (
+                        <p key={activePerson.name} className='mb-4 text-sm text-gray-500'>
                           {bio}
                         </p>
                       ))}

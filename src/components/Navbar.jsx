@@ -24,7 +24,7 @@ function Navbar({ pageType }) {
         <div className='items-center justify-center hidden md:flex md:flex-1 lg:w-0'>
           {navigation.map(item =>
             item.name !== pageType ? (
-              <Link href={item.href}>
+              <Link href={item.href} key={item.href}>
                 <a
                   key={item.name}
                   href={item.href}
@@ -34,7 +34,7 @@ function Navbar({ pageType }) {
                 </a>
               </Link>
             ) : (
-              <Link href={item.href}>
+              <Link href={item.href} key={item.href}>
                 <a
                   key={item.name}
                   href={item.href}
@@ -83,7 +83,7 @@ function Navbar({ pageType }) {
               <div className='grid grid-cols-2 gap-4'>
                 {navigation.map(item =>
                   item.name !== pageType ? (
-                    <Link href={item.href}>
+                    <Link href={item.href} key={item.href}>
                       <a
                         key={item.name}
                         href={item.href}
@@ -93,7 +93,7 @@ function Navbar({ pageType }) {
                       </a>
                     </Link>
                   ) : (
-                    <Link href={item.href}>
+                    <Link href={item.href} key={item.href}>
                       <a
                         key={item.name}
                         href={item.href}
