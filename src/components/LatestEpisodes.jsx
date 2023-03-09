@@ -15,8 +15,7 @@ export default function LatestEpisodes() {
         <div className='max-w-6xl pt-12 pb-10 mx-auto'>
           <h3 className='text-3xl font-bold text-indigo-500'>Latest Episodes</h3>
           <div className='pt-10 grid gap-16 lg:grid-cols-2 lg:gap-x-5 lg:gap-y-12'>
-            {EPISODES.reverse()
-              .slice(0, 4)
+            {EPISODES.slice(0, 4)
               .filter(([, episode]) => new Date(episode.date).getTime() < NOW)
               .map(([slug, episode]) => {
                 const timestamp = new Date(episode.date);
