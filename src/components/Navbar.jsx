@@ -3,6 +3,7 @@ import { Popover, Transition } from '@headlessui/react';
 import { MenuIcon, XIcon } from '@heroicons/react/outline';
 import { BiCoffee as CoffeeIcon } from 'react-icons/bi';
 import Link from 'next/link';
+import useBreakpoint from '../hooks/useBreakpoint';
 
 const navigation = [
   { name: 'Home', href: '/' },
@@ -11,8 +12,16 @@ const navigation = [
 ];
 
 function Navbar({ pageType }) {
+  const breakpoint = useBreakpoint();
   return (
-    <Popover className='relative bg-white'>
+    <Popover
+      className={
+        pageType === 'Home' && breakpoint !== 'sm'
+          ? 'relative md:absolute top-0  left-1/2 z-20'
+          : 'relative bg-white'
+      }
+      style={pageType === 'Home' && breakpoint !== 'sm' ? { transform: 'translateX(-69%)' } : {}}
+    >
       <div className='flex flex-row-reverse items-center px-4 py-6 mx-auto max-w-7xl sm:px-6 md:justify-start md:space-x-10 lg:px-8'>
         <span className='sr-only'>Code Brew</span>
         <div className='my-2 mr-2 md:hidden'>
@@ -25,23 +34,27 @@ function Navbar({ pageType }) {
           {navigation.map(item =>
             item.name !== pageType ? (
               <Link href={item.href} key={item.href}>
-                <a
+                <div
                   key={item.name}
                   href={item.href}
-                  className='mr-4 text-base font-medium text-gray-500 hover:text-indigo-600'
+                  className={`mr-4 text-base font-medium  ${
+                    pageType === 'Home'
+                      ? 'text-indigo-100 hover:text-white'
+                      : 'text-gray-500 hover:text-indigo-600'
+                  } whitespace-nowrap`}
                 >
                   {item.name}
-                </a>
+                </div>
               </Link>
             ) : (
               <Link href={item.href} key={item.href}>
-                <a
+                <div
                   key={item.name}
                   href={item.href}
-                  className='mr-4 text-base font-medium text-indigo-600 hover:text-indigo-600'
+                  className={`mr-4 text-base font-medium text-indigo-600 hover:text-indigo-600 whitespace-nowrap`}
                 >
                   {item.name}
-                </a>
+                </div>
               </Link>
             )
           )}
@@ -66,9 +79,7 @@ function Navbar({ pageType }) {
               <div className='flex items-center justify-between'>
                 <div>
                   <Link href='/'>
-                    <a href='/'>
-                      <CoffeeIcon className='w-auto h-8 text-indigo-500' />
-                    </a>
+                    <CoffeeIcon className='w-auto h-8 text-indigo-500' />
                   </Link>
                 </div>
                 <div className='-mr-2'>
@@ -84,23 +95,23 @@ function Navbar({ pageType }) {
                 {navigation.map(item =>
                   item.name !== pageType ? (
                     <Link href={item.href} key={item.href}>
-                      <a
+                      <span
                         key={item.name}
                         href={item.href}
                         className='text-base font-medium text-gray-900 hover:text-gray-700'
                       >
                         {item.name}
-                      </a>
+                      </span>
                     </Link>
                   ) : (
                     <Link href={item.href} key={item.href}>
-                      <a
+                      <span
                         key={item.name}
                         href={item.href}
                         className='text-base font-medium text-gray-700 hover:text-gray-700'
                       >
                         {item.name}
-                      </a>
+                      </span>
                     </Link>
                   )
                 )}
