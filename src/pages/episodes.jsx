@@ -3,7 +3,12 @@ import episodes from '../lib/episodes.json';
 import withLayout from '../layout/withLayout';
 import { PageSchema } from '../components/Schemas';
 
-const EPISODES = Object.entries(episodes).sort(([, episode]) => episode.episode);
+const EPISODES = Object.entries(episodes).sort((a, b) => {
+  if (a[1].episode < b[1].episode) {
+    return 1;
+  }
+  return -1;
+});
 const SCHEMA_VALUES = [...Object.values(episodes)];
 
 /**

@@ -4,9 +4,13 @@ import episodes from '../lib/episodes.json';
 import { PageSchema } from './Schemas';
 import Link from 'next/link';
 
-const EPISODES = Object.entries(episodes).sort(([, episode]) => episode.episode);
+const EPISODES = Object.entries(episodes).sort((a, b) => {
+  if (a[1].episode < b[1].episode) {
+    return 1;
+  }
+  return -1;
+});
 const SCHEMA_VALUES = [...Object.values(episodes).slice(0, 4)];
-
 export default function LatestEpisodes() {
   // Using a variable here ends up throwing a hydration error, keep it wrapped in state
   const [NOW, setNOW] = useState();
