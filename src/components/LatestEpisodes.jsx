@@ -1,13 +1,16 @@
-import React from 'react';
+import { useState, useEffect } from 'react';
 import dayjs from 'dayjs';
 import episodes from '../lib/episodes.json';
 import { PageSchema } from './Schemas';
+import Link from 'next/link';
 
 const EPISODES = Object.entries(episodes).sort(([, episode]) => episode.episode);
 const SCHEMA_VALUES = [...Object.values(episodes).slice(0, 4)];
 
 export default function LatestEpisodes() {
-  const NOW = new Date().getTime();
+  // Using a variable here ends up throwing a hydration error, keep it wrapped in state
+  const [NOW, setNOW] = useState();
+  useEffect(() => setNOW(new Date().getTime()), []);
   return (
     <>
       <PageSchema episodes={SCHEMA_VALUES} namePostfix='Home' />
@@ -24,10 +27,10 @@ export default function LatestEpisodes() {
                     <p className='text-sm text-gray-300'>
                       <time dateTime={timestamp}>{dayjs(timestamp).format('MMMM D, YYYY')}</time>
                     </p>
-                    <a href={`/episodes/${slug}`} className='block mt-2'>
+                    <Link href={`/episodes/${slug}`} className='block mt-2'>
                       <h4 className='text-xl font-semibold text-gray-100'>{episode.title}</h4>
                       <p className='mt-3 text-base text-gray-300'>{episode.description}</p>
-                    </a>
+                    </Link>
                   </div>
                 );
               })}

@@ -45,7 +45,7 @@ const people = [
     role: 'Full-stack Engineer',
     imageUrl: '/assets/img/dane.jpg',
     imageAlt: 'Dane Burns',
-    bio: "Brandon put this placeholder here because I haven't filled my bio out yet",
+    bio: 'Monads. Monads. Monads.',
     portfolio: '',
     linkedin: 'https://www.linkedin.com/in/dane-burns-06b0b634',
     github: 'https://github.com/daneburns',
