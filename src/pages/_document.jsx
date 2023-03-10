@@ -1,13 +1,19 @@
 /* eslint-disable react-perf/jsx-no-new-object-as-prop */
 import { Html, Head, Main, NextScript } from 'next/document';
+import Script from 'next/script';
 import { GOOGLE_TRACKING_ID } from '../constants';
 
 export default function Document() {
   return (
     <Html lang='en'>
       <Head>
-        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TRACKING_ID}`} />
-        <script
+        <Script
+          async
+          src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TRACKING_ID}`}
+          strategy='afterInteractive'
+        />
+        <Script
+          strategy='afterInteractive'
           // eslint-disable-next-line react/no-danger
           dangerouslySetInnerHTML={{
             __html: `

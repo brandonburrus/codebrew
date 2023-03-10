@@ -15,10 +15,9 @@ export default function HeadComponent({ pageType }) {
   const { pathname = '/', query = '' } = router;
 
   const formattedPath = getFormattedPath(pathname, query);
-
   return (
     <Head>
-      <title>Code Brew Podcast{pageType ? ` - ${pageType}` : ''}</title>
+      <title>{`Code Brew Podcast${pageType ? ` - ${pageType}` : ''}`}</title>
       <link
         type='application/rss+xml'
         rel='alternate'
