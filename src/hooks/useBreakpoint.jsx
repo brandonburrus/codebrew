@@ -12,11 +12,11 @@ const useBreakpoint = () => {
         fullConfig.theme.screens[value].slice(0, fullConfig.theme.screens[value].indexOf('px'));
       let currentBreakpoint = 'sm';
       let biggestBreakpointValue = 0;
-      for (const breakpoint of Object.keys(fullConfig.theme.screens)) {
-        const breakpointValue = getBreakpointValue(breakpoint);
+      for (const bp of Object.keys(fullConfig.theme.screens)) {
+        const breakpointValue = getBreakpointValue(bp);
         if (breakpointValue > biggestBreakpointValue && window.innerWidth >= breakpointValue) {
           biggestBreakpointValue = breakpointValue;
-          currentBreakpoint = breakpoint;
+          currentBreakpoint = bp;
         }
       }
       setBreakpoint(currentBreakpoint);
