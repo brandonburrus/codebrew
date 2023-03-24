@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 24 Mar 2023 01:39:50 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 24 Mar 2023 01:50:35 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -389,7 +389,7 @@
             <link>how-high-are-you</link>
             <guid isPermaLink="false">how-high-are-you-24</guid>
             <pubDate>Thu, 23 Mar 2023 13:30:00 GMT</pubDate>
-            <enclosure url="https://s3.us-west-2.amazonaws.com/episodes.codebrew.fm/0025-how-high-are-you.mp3" length="0" type="audio/mpeg"/>
+            <enclosure url="https://episodes.codebrew.fm/0025-how-high-are-you.mp3" length="0" type="audio/mpeg"/>
             <itunes:episode>24</itunes:episode>
             <itunes:title>How High Are You?</itunes:title>
             <itunes:subtitle>This episode we discuss about our experiences up and down the stack, from bare metal to web dev.</itunes:subtitle>
