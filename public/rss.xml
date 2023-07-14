@@ -9,7 +9,7 @@
             <link>https://codebrew.fm</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 24 Mar 2023 01:50:35 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 05 May 2023 02:20:22 GMT</lastBuildDate>
         <atom:link href="https://codebrew.fm/rss.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Sat, 20 Jun 2020 12:00:00 GMT</pubDate>
         <copyright><![CDATA[2022 Brandon Burrus]]></copyright>
@@ -394,6 +394,21 @@
             <itunes:title>How High Are You?</itunes:title>
             <itunes:subtitle>This episode we discuss about our experiences up and down the stack, from bare metal to web dev.</itunes:subtitle>
             <itunes:duration>2:01:11</itunes:duration>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[What Makes a Good Developer?]]></title>
+            <description><![CDATA[We dip our hands in ambrosia and get deep into good developer habits.]]></description>
+            <link>what-makes-a-good-developer</link>
+            <guid isPermaLink="false">what-makes-a-good-developer-25</guid>
+            <pubDate>Thu, 20 Apr 2023 13:30:00 GMT</pubDate>
+            <enclosure url="https://episodes.codebrew.fm/0026-What-Makes-a-Good-Developer.mp3" length="0" type="audio/mpeg"/>
+            <itunes:episode>25</itunes:episode>
+            <itunes:title>What Makes a Good Developer?</itunes:title>
+            <itunes:subtitle>We dip our hands in ambrosia and get deep into good developer habits.</itunes:subtitle>
+            <itunes:duration>2:58:35</itunes:duration>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:episodeType>full</itunes:episodeType>
             <itunes:image href="https://codebrew.fm/podcast-artwork-large.jpg"/>
